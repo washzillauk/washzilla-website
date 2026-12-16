@@ -41,7 +41,7 @@ function CloseIcon() {
 }
 
 const quoteButton =
-  "inline-flex items-center justify-center gap-2 px-6 py-3 font-display text-xl uppercase tracking-wide transition-transform hover:-translate-y-0.5 bg-accent text-accent-foreground shadow-block-blue";
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap px-4 py-3 font-display text-xl xl:px-6 uppercase tracking-wide transition-transform hover:-translate-y-0.5 bg-accent text-accent-foreground shadow-block-blue";
 
 export default function Header() {
   const pathname = usePathname();
@@ -56,12 +56,12 @@ export default function Header() {
         <Link href="/" aria-current={pathname === "/" ? "page" : undefined}>
           <img src="/media/washzilla-logo.png" alt="Washzilla Exterior Pressure Washing" width="600" height="200" className="h-12 w-auto md:h-14" />
         </Link>
-        <nav className="hidden items-center gap-6 lg:flex">
+        <nav className="hidden items-center gap-3 whitespace-nowrap lg:flex xl:gap-6">
           {navLinks.map((link) =>
             link.to === "/services" ? (
               <div key={link.to} className="group relative">
                 <Link
-                  className={`flex items-center gap-1 font-display text-lg uppercase tracking-wide text-foreground transition-colors hover:text-primary${isActive(link.to) ? " text-primary" : ""}`}
+                  className={`flex items-center gap-1 font-display text-base uppercase tracking-wide text-foreground xl:text-lg transition-colors hover:text-primary${isActive(link.to) ? " text-primary" : ""}`}
                   href="/services"
                 >
                   Services
@@ -84,7 +84,7 @@ export default function Header() {
             ) : (
               <Link
                 key={link.to}
-                className={`font-display text-lg uppercase tracking-wide text-foreground transition-colors hover:text-primary${isActive(link.to) ? " text-primary" : ""}`}
+                className={`font-display text-base uppercase tracking-wide text-foreground xl:text-lg transition-colors hover:text-primary${isActive(link.to) ? " text-primary" : ""}`}
                 href={link.to}
                 aria-current={isActive(link.to) ? "page" : undefined}
               >
@@ -93,7 +93,7 @@ export default function Header() {
             ),
           )}
         </nav>
-        <div className="hidden items-center gap-3 lg:flex">
+        <div className="hidden items-center gap-3 whitespace-nowrap lg:flex">
           <a href={site.phoneHref} className="flex items-center gap-2 font-bold text-primary">
             <PhoneIcon />
             {site.phone}

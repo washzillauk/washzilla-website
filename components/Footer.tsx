@@ -50,6 +50,9 @@ export default function Footer() {
               <Link className="hover:text-accent" href="/gallery">Gallery</Link>
             </li>
             <li>
+              <Link className="hover:text-accent" href="/blog">Blogs</Link>
+            </li>
+            <li>
               <Link className="hover:text-accent" href="/contact">Contact</Link>
             </li>
           </ul>
