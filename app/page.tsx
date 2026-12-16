@@ -714,7 +714,7 @@ export default function HomePage() {
           </div>
           <div className="mt-10 border-l-8 border-accent bg-card p-6">
             <h3 className="text-2xl">Opening hours</h3>
-            <p className="mt-2 text-muted-foreground">Mon–Fri 8am–6pm · Sat 8am–4pm · Commercial work available out of hours</p>
+            <p className="mt-2 text-muted-foreground">Open 24 hours, 7 days a week</p>
           </div>
         </div>
         <QuoteForm />
