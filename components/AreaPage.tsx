@@ -1,5 +1,6 @@
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
+import RoofExtras from "@/components/RoofExtras";
 import JsonLd from "@/components/JsonLd";
 import { business } from "@/lib/schema";
 import { services, site } from "@/lib/site";
@@ -48,7 +49,7 @@ function Section({ block }: { block: Block }) {
   if (block.t === "table") {
     body = (
       <div className="mt-8 overflow-x-auto">
-        <table className="w-full min-w-[34rem] border-collapse text-left">
+        <table className={`w-full border-collapse text-left ${block.head.length > 2 ? "min-w-[34rem]" : ""}`}>
           <thead>
             <tr>
               {block.head.map((c) => (
@@ -91,6 +92,19 @@ function Section({ block }: { block: Block }) {
         <blockquote className={`text-xl ${tone.muted}`}>{block.quote}</blockquote>
         <figcaption className="mt-4 font-display text-xl uppercase">{block.by} · Google review</figcaption>
       </figure>
+    );
+  }
+  if (block.t === "reviews") {
+    body = (
+      <div className={`mt-8 grid gap-6 ${block.items.length > 2 ? "lg:grid-cols-3" : "sm:grid-cols-2"}`}>
+        {block.items.map(([quote, by]) => (
+          <figure key={by} className={`border-t-8 border-accent p-6 ${tone.box}`}>
+            <p className="text-accent" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote className={`mt-3 text-lg ${tone.muted}`}>{quote}</blockquote>
+            <figcaption className="mt-4 font-display text-xl uppercase">{by} · Google review</figcaption>
+          </figure>
+        ))}
+      </div>
     );
   }
   return (
@@ -157,6 +171,8 @@ export default function AreaPage({ area }: { area: Area }) {
         {area.blocks.map((block) => (
           <Section key={block.h} block={block} />
         ))}
+
+        {area.service === "roof-cleaning" && <RoofExtras />}
 
         <section className="mx-auto max-w-4xl px-4 py-16">
           <h2 className="text-4xl md:text-5xl">{area.faqTitle}</h2>

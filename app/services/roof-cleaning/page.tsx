@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AreaLinks from "@/components/AreaLinks";
 import QuoteForm from "@/components/QuoteForm";
+import RoofExtras from "@/components/RoofExtras";
 import JsonLd from "@/components/JsonLd";
 import { serviceSchema } from "@/lib/schema";
 
@@ -289,6 +290,7 @@ export default function RoofCleaningPage() {
           </figure>
         </div>
       </section>
+      <RoofExtras />
       <section className="mx-auto max-w-4xl px-4 py-24">
         <div className="mx-auto max-w-3xl text-center">
           <p className="font-display text-lg uppercase tracking-widest text-accent">Got questions?</p>
@@ -337,7 +339,7 @@ export default function RoofCleaningPage() {
           </details>
           <details className="group border-2 border-border bg-card p-6 open:border-primary">
             <summary className="cursor-pointer list-none font-display text-2xl uppercase">How long will it stay clean?</summary>
-            <p className="mt-4 text-muted-foreground">With biocide treatment, most roofs stay clean for several years. We can offer a maintenance re-treat.</p>
+            <p className="mt-4 text-muted-foreground">We give a 3-year written guarantee against moss coming back. A top-up treatment can help keep your roof clear for longer.</p>
           </details>
           <details className="group border-2 border-border bg-card p-6 open:border-primary">
             <summary className="cursor-pointer list-none font-display text-2xl uppercase">Is it safe for my plants and pets?</summary>

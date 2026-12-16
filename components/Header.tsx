@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { navLinks, services, site } from "@/lib/site";
+import { navLinks, roofAreas, services, site } from "@/lib/site";
 
 function ChevronDown() {
   return (
@@ -47,7 +47,14 @@ export default function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
-  const isActive = (to: string) => (to === "/" ? pathname === "/" : pathname === to || pathname.startsWith(`${to}/`));
+  // Roof town pages live under /services but belong to the Areas tab.
+  const onTownPage = pathname.startsWith("/services/roof-cleaning/");
+  const isActive = (to: string) => {
+    if (to === "/") return pathname === "/";
+    if (to === "/areas") return pathname === to || onTownPage;
+    if (to === "/services" && onTownPage) return false;
+    return pathname === to || pathname.startsWith(`${to}/`);
+  };
   const close = () => setOpen(false);
 
   return (
@@ -58,7 +65,31 @@ export default function Header() {
         </Link>
         <nav className="hidden items-center gap-3 whitespace-nowrap lg:flex xl:gap-6">
           {navLinks.map((link) =>
-            link.to === "/services" ? (
+            link.to === "/areas" ? (
+              <div key={link.to} className="group relative">
+                <Link
+                  className={`flex items-center gap-1 font-display text-base uppercase tracking-wide text-foreground xl:text-lg transition-colors hover:text-primary${isActive(link.to) ? " text-primary" : ""}`}
+                  href="/areas"
+                >
+                  Areas
+                  <ChevronDown />
+                </Link>
+                <div className="invisible absolute left-1/2 top-full w-[30rem] -translate-x-1/2 pt-4 opacity-0 transition-all group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                  <div className="grid grid-cols-2 border-4 border-primary bg-ink shadow-block">
+                    <p className="col-span-2 border-b border-border px-5 py-3 font-display uppercase text-primary">Roof cleaning in</p>
+                    {roofAreas.map((a) => (
+                      <Link
+                        key={a.href}
+                        className="block border-b border-border px-5 py-3 font-display uppercase last:border-0 hover:bg-accent hover:text-accent-foreground"
+                        href={a.href}
+                      >
+                        {a.town}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ) : link.to === "/services" ? (
               <div key={link.to} className="group relative">
                 <Link
                   className={`flex items-center gap-1 font-display text-base uppercase tracking-wide text-foreground xl:text-lg transition-colors hover:text-primary${isActive(link.to) ? " text-primary" : ""}`}
@@ -123,6 +154,12 @@ export default function Header() {
             <Link className="block py-2 font-display text-2xl uppercase" href={link.to} onClick={close}>
               {link.label}
             </Link>
+            {link.to === "/areas" &&
+              roofAreas.map((a) => (
+                <Link key={a.href} className="block py-1 pl-4 font-display text-lg uppercase text-primary" href={a.href} onClick={close}>
+                  Roof Cleaning {a.town}
+                </Link>
+              ))}
             {link.to === "/services" &&
               services.map((s) => (
                 <Link

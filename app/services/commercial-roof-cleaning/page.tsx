@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
+import { SevenSteps } from "@/components/RoofExtras";
 import JsonLd from "@/components/JsonLd";
 import { serviceSchema } from "@/lib/schema";
 
@@ -265,6 +266,7 @@ export default function CommercialRoofCleaningPage() {
           </div>
         </div>
       </section>
+      <SevenSteps />
       <section className="mx-auto max-w-7xl px-4 pb-24">
         <div className="max-w-3xl">
           <p className="font-display text-lg uppercase tracking-widest text-accent">On the job</p>

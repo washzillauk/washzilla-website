@@ -44,6 +44,9 @@ export default function Footer() {
               <Link className="hover:text-accent" href="/services">Services</Link>
             </li>
             <li>
+              <Link className="hover:text-accent" href="/areas">Areas</Link>
+            </li>
+            <li>
               <Link className="hover:text-accent" href="/case-studies">Case Studies</Link>
             </li>
             <li>
