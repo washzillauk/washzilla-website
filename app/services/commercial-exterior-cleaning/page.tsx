@@ -36,9 +36,9 @@ export default function CommercialExteriorCleaningPage() {
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
-            <p className="mb-4 inline-block bg-accent px-3 py-1 font-display text-lg uppercase text-accent-foreground">Commercial Exterior Cleaning</p>
-            <h1 className="max-w-4xl text-5xl md:text-7xl lg:text-8xl">Built for business. Scaled for big jobs.</h1>
-            <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Car parks, shop fronts, forecourts and cladding cleaned with minimal disruption.</p>
+            <p className="mb-4 inline-block bg-accent px-3 py-1 font-display text-lg uppercase text-accent-foreground">Built for business. Scaled for big jobs.</p>
+            <h1 className="max-w-4xl text-5xl md:text-7xl lg:text-8xl">Commercial exterior cleaning in Birmingham</h1>
+            <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Car parks, shop fronts, forecourts and cladding cleaned with minimal disruption, across Birmingham and the West Midlands.</p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link className="inline-flex items-center justify-center gap-2 px-6 py-3 font-display text-xl uppercase tracking-wide transition-transform hover:-translate-y-0.5 bg-accent text-accent-foreground shadow-block-blue" href="/contact">Get a free quote</Link>
               <a href="tel:+447745424130" className="inline-flex items-center gap-2 border-2 border-foreground px-6 py-3 font-display text-xl uppercase">
@@ -140,11 +140,11 @@ export default function CommercialExteriorCleaningPage() {
         <div>
           <div className="max-w-3xl">
             <p className="font-display text-lg uppercase tracking-widest text-accent">The service</p>
-            <h2 className="mt-2 text-4xl md:text-6xl">Commercial Exterior Cleaning</h2>
+            <h2 className="mt-2 text-4xl md:text-6xl">Commercial exterior building cleaning and jet washing</h2>
           </div>
           <div className="mt-8 space-y-5 text-lg text-muted-foreground">
             <p>Your premises say everything about your business before a customer walks through the door. Grimy forecourts, gum-covered entrances and stained cladding send the wrong message — and in high-traffic areas they can also become a slip hazard and a liability.</p>
-            <p>Washzilla provides commercial exterior cleaning for retail units, offices, pubs and restaurants, industrial estates, schools, care homes, letting agents and property managers. We work early mornings, evenings and weekends to keep disruption to an absolute minimum.</p>
+            <p>Washzilla provides commercial exterior cleaning services, including commercial jet washing and commercial pressure washing services, for retail units, offices, pubs and restaurants, industrial estates, schools, care homes, letting agents and property managers. We work early mornings, evenings and weekends to keep disruption to an absolute minimum.</p>
             <p>Full risk assessments and method statements are provided as standard, and we offer one-off deep cleans or scheduled maintenance contracts so your site always looks its best.</p>
           </div>
         </div>
@@ -327,6 +327,26 @@ export default function CommercialExteriorCleaningPage() {
           <h2 className="mt-2 text-4xl md:text-6xl">FAQs</h2>
         </div>
         <div className="mt-12 space-y-4">
+          <details className="group border-2 border-border bg-card p-6 open:border-primary">
+            <summary className="cursor-pointer list-none font-display text-2xl uppercase">Do you clean industrial roofs and skylights?</summary>
+            <p className="mt-4 text-muted-foreground">Yes, we quote industrial roofs and skylights. See <Link className="underline" href="/services/commercial-roof-cleaning">commercial roof cleaning</Link>.</p>
+          </details>
+          <details className="group border-2 border-border bg-card p-6 open:border-primary">
+            <summary className="cursor-pointer list-none font-display text-2xl uppercase">Do you clean stonework, render and cladding?</summary>
+            <p className="mt-4 text-muted-foreground">Yes. We match the method and chemistry to the surface rather than blasting it with pressure.</p>
+          </details>
+          <details className="group border-2 border-border bg-card p-6 open:border-primary">
+            <summary className="cursor-pointer list-none font-display text-2xl uppercase">Do you clean drive-thrus and block paving?</summary>
+            <p className="mt-4 text-muted-foreground">Yes, including drive-thru lanes, bin stores and block paved areas.</p>
+          </details>
+          <details className="group border-2 border-border bg-card p-6 open:border-primary">
+            <summary className="cursor-pointer list-none font-display text-2xl uppercase">Do you do post-build exterior cleans?</summary>
+            <p className="mt-4 text-muted-foreground">Yes, we clean the outside of new and refurbished buildings.</p>
+          </details>
+          <details className="group border-2 border-border bg-card p-6 open:border-primary">
+            <summary className="cursor-pointer list-none font-display text-2xl uppercase">Can you clean commercial gutters and solar panels?</summary>
+            <p className="mt-4 text-muted-foreground">Yes. <Link className="underline" href="/services/gutter-cleaning">Gutter cleaning</Link> is done from the ground, up to 3 storeys.</p>
+          </details>
           <details className="group border-2 border-border bg-card p-6 open:border-primary">
             <summary className="cursor-pointer list-none font-display text-2xl uppercase">What types of business do you work with?</summary>
             <p className="mt-4 text-muted-foreground">Retail, offices, hospitality, industrial units, schools, care homes, landlords and property managers.</p>
@@ -517,12 +537,12 @@ export default function CommercialExteriorCleaningPage() {
               </span>
               5.0
               {" from "}
-              5
+              8
               {" Google reviews"}
             </p>
             <p className="text-sm text-muted-foreground">
               {"Review snapshot checked "}
-              19 November 2026
+              16 December 2026
             </p>
             <div className="flex flex-wrap gap-3">
               <a href={"https://www.google.com/maps/dir/?api=1&destination=52.400783,-2.021999"} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-accent px-6 py-3 font-display text-xl uppercase text-accent-foreground shadow-block-blue transition-transform hover:-translate-y-0.5">

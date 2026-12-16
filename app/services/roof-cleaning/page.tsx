@@ -36,9 +36,9 @@ export default function RoofCleaningPage() {
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
-            <p className="mb-4 inline-block bg-accent px-3 py-1 font-display text-lg uppercase text-accent-foreground">Roof Cleaning</p>
-            <h1 className="max-w-4xl text-5xl md:text-7xl lg:text-8xl">Kill the moss. Save the roof.</h1>
-            <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Safe moss removal and soft-wash treatment that protects your tiles.</p>
+            <p className="mb-4 inline-block bg-accent px-3 py-1 font-display text-lg uppercase text-accent-foreground">Kill the moss. Save the roof.</p>
+            <h1 className="max-w-4xl text-5xl md:text-7xl lg:text-8xl">Roof cleaning in Birmingham</h1>
+            <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Safe roof moss removal and a soft-wash treatment that protects your tiles. Based in Rubery, working across Birmingham and the West Midlands.</p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link className="inline-flex items-center justify-center gap-2 px-6 py-3 font-display text-xl uppercase tracking-wide transition-transform hover:-translate-y-0.5 bg-accent text-accent-foreground shadow-block-blue" href="/contact">Get a free quote</Link>
               <a href="tel:+447745424130" className="inline-flex items-center gap-2 border-2 border-foreground px-6 py-3 font-display text-xl uppercase">
@@ -140,11 +140,11 @@ export default function RoofCleaningPage() {
         <div>
           <div className="max-w-3xl">
             <p className="font-display text-lg uppercase tracking-widest text-accent">The service</p>
-            <h2 className="mt-2 text-4xl md:text-6xl">Roof Cleaning</h2>
+            <h2 className="mt-2 text-4xl md:text-6xl">Roof moss removal and soft wash roof cleaning</h2>
           </div>
           <div className="mt-8 space-y-5 text-lg text-muted-foreground">
             <p>Moss on a roof isn't just ugly — it's destructive. It holds water against your tiles, lifts them as it grows, blocks gutters and in winter the trapped moisture freezes and cracks tiles from within. Left alone, a mossy roof becomes an expensive roof.</p>
-            <p>Washzilla removes moss by hand scraping and controlled brushing, never blasting tiles with high pressure that strips their protective surface. We then apply a soft-wash biocide that kills spores, lichen and algae right down to the root, so the roof keeps getting cleaner for weeks after we leave.</p>
+            <p>Washzilla is a Rubery roof cleaning company. Our roof cleaning services remove moss by hand scraping and controlled brushing, never blasting tiles with high pressure that strips their protective surface. We then apply a soft-wash biocide roof treatment that kills spores, lichen and algae right down to the root, so the roof keeps getting cleaner for weeks after we leave.</p>
             <p>We finish by clearing all debris from the gutters and downpipes — so the moss we've removed doesn't end up blocking your drainage.</p>
           </div>
         </div>
@@ -380,12 +380,48 @@ export default function RoofCleaningPage() {
           </div>
         </div>
       </section>
+      <section className="mx-auto max-w-7xl px-4 pt-24">
+        <div className="max-w-3xl">
+          <p className="font-display text-lg uppercase tracking-widest text-accent">Google reviews</p>
+          <h2 className="mt-2 text-4xl md:text-6xl">What roof customers say</h2>
+        </div>
+        <div className="mt-10 grid gap-6 md:grid-cols-2">
+          <figure className="border-t-8 border-accent bg-card p-8">
+            <blockquote className="text-lg text-muted-foreground">{"Had our roof cleaned by Washzilla in Solihull and the results have been fantastic. The house looks so much fresher from the outside now. Professional service, good communication and a great finish. Definitely worth getting done."}</blockquote>
+            <figcaption className="mt-4 font-display text-xl uppercase">Benyamin Shams · Google review</figcaption>
+          </figure>
+          <figure className="border-t-8 border-accent bg-card p-8">
+            <blockquote className="text-lg text-muted-foreground">{"Really happy with the results washzilla achieved cleaning our roof it’s come up lovely would highly recommend. Will be getting them out to do our driveway soon 🙂 Thanks guys."}</blockquote>
+            <figcaption className="mt-4 font-display text-xl uppercase">Lyndsey Sharp · Google review</figcaption>
+          </figure>
+          <figure className="border-t-8 border-accent bg-card p-8">
+            <blockquote className="text-lg text-muted-foreground">{"Booked Washzilla to pop out and clean our roof and we were so happy with the results couldn’t thank Josh and the team enough! They managed to do it in one whole day as well. Would most definitely recommend!"}</blockquote>
+            <figcaption className="mt-4 font-display text-xl uppercase">Franki Gates · Google review</figcaption>
+          </figure>
+          <figure className="border-t-8 border-accent bg-card p-8">
+            <blockquote className="text-lg text-muted-foreground">{"Great company done a fantastic job on my roof would highly recommend 😀"}</blockquote>
+            <figcaption className="mt-4 font-display text-xl uppercase">doreen garbett · Google review</figcaption>
+          </figure>
+        </div>
+      </section>
       <section className="mx-auto max-w-4xl px-4 py-24">
         <div className="mx-auto max-w-3xl text-center">
           <p className="font-display text-lg uppercase tracking-widest text-accent">Got questions?</p>
           <h2 className="mt-2 text-4xl md:text-6xl">FAQs</h2>
         </div>
         <div className="mt-12 space-y-4">
+          <details className="group border-2 border-border bg-card p-6 open:border-primary">
+            <summary className="cursor-pointer list-none font-display text-2xl uppercase">How much does roof cleaning cost?</summary>
+            <p className="mt-4 text-muted-foreground">A typical house roof clean is £700 to £900. The price depends on the size and condition of the roof, so send us a few photos for a fixed quote. Payment is on completion, with no deposit.</p>
+          </details>
+          <details className="group border-2 border-border bg-card p-6 open:border-primary">
+            <summary className="cursor-pointer list-none font-display text-2xl uppercase">Do you offer roof moss removal near me?</summary>
+            <p className="mt-4 text-muted-foreground">We are based in Rubery and clean roofs across Birmingham, Solihull, Coventry, Wolverhampton, Dudley and Walsall.</p>
+          </details>
+          <details className="group border-2 border-border bg-card p-6 open:border-primary">
+            <summary className="cursor-pointer list-none font-display text-2xl uppercase">Do you clean commercial roofs?</summary>
+            <p className="mt-4 text-muted-foreground">Yes. See our <Link className="underline" href="/services/commercial-roof-cleaning">commercial roof cleaning</Link> service.</p>
+          </details>
           <details className="group border-2 border-border bg-card p-6 open:border-primary">
             <summary className="cursor-pointer list-none font-display text-2xl uppercase">Do you need scaffolding?</summary>
             <p className="mt-4 text-muted-foreground">Most roofs can be accessed safely with roof ladders and our equipment, so scaffolding is rarely needed.</p>
@@ -576,12 +612,12 @@ export default function RoofCleaningPage() {
               </span>
               5.0
               {" from "}
-              5
+              8
               {" Google reviews"}
             </p>
             <p className="text-sm text-muted-foreground">
               {"Review snapshot checked "}
-              19 November 2026
+              16 December 2026
             </p>
             <div className="flex flex-wrap gap-3">
               <a href={"https://www.google.com/maps/dir/?api=1&destination=52.400783,-2.021999"} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-accent px-6 py-3 font-display text-xl uppercase text-accent-foreground shadow-block-blue transition-transform hover:-translate-y-0.5">
