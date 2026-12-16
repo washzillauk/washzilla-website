@@ -1,21 +1,27 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
+import JsonLd from "@/components/JsonLd";
+import { serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   "title": {
-    "absolute": "Roof Cleaning | Washzilla"
+    "absolute": "Roof Cleaning Birmingham | Moss Removal | Washzilla"
   },
-  "description": "Safe moss removal and soft-wash treatment that protects your tiles. Professional roof cleaning from Washzilla — free quotes, fully insured.",
+  "description": "Roof cleaning in Birmingham with safe moss removal and a soft-wash treatment that protects your tiles. Fully insured. Get your free quote today.",
   "alternates": {
     "canonical": "https://washzilla.co.uk/services/roof-cleaning"
   },
   "openGraph": {
+    "type": "website",
+    "images": ["/og-image.jpg"],
     "title": "Roof Cleaning | Washzilla",
     "description": "Safe moss removal and soft-wash treatment that protects your tiles. Professional roof cleaning from Washzilla — free quotes, fully insured.",
     "url": "https://washzilla.co.uk/services/roof-cleaning"
   },
   "twitter": {
+    "card": "summary_large_image",
+    "images": ["/og-image.jpg"],
     "title": "Roof Cleaning | Washzilla",
     "description": "Safe moss removal and soft-wash treatment that protects your tiles. Professional roof cleaning from Washzilla — free quotes, fully insured."
   }
@@ -24,8 +30,9 @@ export const metadata: Metadata = {
 export default function RoofCleaningPage() {
   return (
     <>
+      <JsonLd data={serviceSchema("roof-cleaning", "Roof Cleaning")} />
       <section className="relative overflow-hidden">
-        <img src="/media/washzilla-clean-porch-roof-and-gutter-line.webp" alt="Clean porch roof and gutter line" className="absolute inset-0 h-full w-full object-cover" />
+        <img src="/media/washzilla-clean-porch-roof-and-gutter-line.webp" width="1200" height="1600" fetchPriority="high" alt="Clean porch roof and gutter line" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
@@ -246,7 +253,7 @@ export default function RoofCleaningPage() {
           <h2 className="mt-2 text-4xl md:text-6xl">How we attack it</h2>
         </div>
         <button className={"items-center justify-center gap-2 whitespace-nowrap text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground relative mt-10 block h-auto w-full overflow-hidden rounded-none border-2 border-primary p-0"} aria-label="Enlarge The 7-step Washzilla roof restoration system">
-          <img src="/media/washzilla-roof-seven-steps.webp" alt="The 7-step Washzilla roof restoration system" loading="lazy" className="h-auto w-full" />
+          <img src="/media/washzilla-roof-seven-steps.webp" width="1536" height="1024" alt="The 7-step Washzilla roof restoration system" loading="lazy" className="h-auto w-full" />
           <span className="absolute right-3 top-3 bg-background p-2 text-primary">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-expand" aria-hidden="true">
               <path d="m15 15 6 6" />
@@ -267,7 +274,7 @@ export default function RoofCleaningPage() {
               <path d="m6 6 12 12" />
             </svg>
           </button>
-          <img src="/media/washzilla-roof-seven-steps.webp" alt="The 7-step Washzilla roof restoration system" className="mx-auto mt-12 w-full min-w-[1100px] max-w-7xl" />
+          <img src="/media/washzilla-roof-seven-steps.webp" width="1536" height="1024" alt="The 7-step Washzilla roof restoration system" className="mx-auto mt-12 w-full min-w-[1100px] max-w-7xl" />
         </dialog>
         <div className="mt-14 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
           <div className="relative border-2 border-border bg-card p-8">
@@ -314,39 +321,39 @@ export default function RoofCleaningPage() {
         </div>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-tiled-roof-in-sunlight.webp" alt="Tiled roof in sunlight" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-tiled-roof-in-sunlight.webp" width="1200" height="1600" alt="Tiled roof in sunlight" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Tiled roof in sunlight</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-tiled-roof-at-sunset.webp" alt="Clean tiled roof at sunset" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-tiled-roof-at-sunset.webp" width="1200" height="1600" alt="Clean tiled roof at sunset" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean tiled roof at sunset</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-roof-tiles-and-ridge.webp" alt="Clean roof tiles and ridge" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-roof-tiles-and-ridge.webp" width="1200" height="1600" alt="Clean roof tiles and ridge" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean roof tiles and ridge</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-roof-tiles-with-moss-growth.webp" alt="Roof tiles with moss growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-roof-tiles-with-moss-growth.webp" width="1200" height="1600" alt="Roof tiles with moss growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Roof tiles with moss growth</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-porch-roof-with-moss-growth.webp" alt="Porch roof with moss growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-porch-roof-with-moss-growth.webp" width="1200" height="1600" alt="Porch roof with moss growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Porch roof with moss growth</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-porch-roof-and-gutter-line.webp" alt="Clean porch roof and gutter line" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-porch-roof-and-gutter-line.webp" width="1200" height="1600" alt="Clean porch roof and gutter line" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean porch roof and gutter line</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-tiled-extension-roof.webp" alt="Clean tiled extension roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-tiled-extension-roof.webp" width="1200" height="1600" alt="Clean tiled extension roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean tiled extension roof</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-dormer-roof.webp" alt="Clean dormer roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-dormer-roof.webp" width="1200" height="1600" alt="Clean dormer roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean dormer roof</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-roof-with-guttering-along-the-eaves.webp" alt="Clean roof with guttering along the eaves" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-roof-with-guttering-along-the-eaves.webp" width="1200" height="1600" alt="Clean roof with guttering along the eaves" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean roof with guttering along the eaves</figcaption>
           </figure>
         </div>
@@ -550,7 +557,7 @@ export default function RoofCleaningPage() {
           </div>
           <div className="flex flex-col items-start gap-3 md:items-end">
             <p className="flex items-center gap-2 font-display text-xl uppercase">
-              <span className="flex text-primary" aria-label="5 out of 5 stars">
+              <span className="flex text-primary" role="img" aria-label="5 out of 5 stars">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-star h-5 w-5 fill-current" aria-hidden="true">
                   <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
                 </svg>

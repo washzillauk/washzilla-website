@@ -1,21 +1,27 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
+import JsonLd from "@/components/JsonLd";
+import { serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   "title": {
-    "absolute": "Patio Cleaning | Washzilla"
+    "absolute": "Patio Cleaning Birmingham | Stone & Porcelain | Washzilla"
   },
-  "description": "Bring sandstone, slate, porcelain and concrete patios back from the dead. Professional patio cleaning from Washzilla — free quotes, fully insured.",
+  "description": "Patio cleaning in Birmingham for sandstone, slate, porcelain and concrete. Bring your patio back from the dead. Fully insured, with free quotes.",
   "alternates": {
     "canonical": "https://washzilla.co.uk/services/patio-cleaning"
   },
   "openGraph": {
+    "type": "website",
+    "images": ["/og-image.jpg"],
     "title": "Patio Cleaning | Washzilla",
     "description": "Bring sandstone, slate, porcelain and concrete patios back from the dead. Professional patio cleaning from Washzilla — free quotes, fully insured.",
     "url": "https://washzilla.co.uk/services/patio-cleaning"
   },
   "twitter": {
+    "card": "summary_large_image",
+    "images": ["/og-image.jpg"],
     "title": "Patio Cleaning | Washzilla",
     "description": "Bring sandstone, slate, porcelain and concrete patios back from the dead. Professional patio cleaning from Washzilla — free quotes, fully insured."
   }
@@ -24,8 +30,9 @@ export const metadata: Metadata = {
 export default function PatioCleaningPage() {
   return (
     <>
+      <JsonLd data={serviceSchema("patio-cleaning", "Patio Cleaning")} />
       <section className="relative overflow-hidden">
-        <img src="/media/washzilla-clean-garden-paving-and-steps.webp" alt="Clean garden paving and steps" className="absolute inset-0 h-full w-full object-cover" />
+        <img src="/media/washzilla-clean-garden-paving-and-steps.webp" width="1200" height="1600" fetchPriority="high" alt="Clean garden paving and steps" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
@@ -275,39 +282,39 @@ export default function PatioCleaningPage() {
         </div>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-garden-paving-with-algae-growth.webp" alt="Garden paving with algae growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-garden-paving-with-algae-growth.webp" width="1200" height="1600" alt="Garden paving with algae growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Garden paving with algae growth</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-stone-patio-and-steps.webp" alt="Stone patio and steps" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-stone-patio-and-steps.webp" width="720" height="960" alt="Stone patio and steps" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Stone patio and steps</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-garden-steps-with-moss-growth.webp" alt="Garden steps with moss growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-garden-steps-with-moss-growth.webp" width="720" height="960" alt="Garden steps with moss growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Garden steps with moss growth</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-garden-paving-and-steps.webp" alt="Clean garden paving and steps" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-garden-paving-and-steps.webp" width="1200" height="1600" alt="Clean garden paving and steps" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean garden paving and steps</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-stone-paving-beside-a-home.webp" alt="Clean stone paving beside a home" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-stone-paving-beside-a-home.webp" width="1200" height="1600" alt="Clean stone paving beside a home" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean stone paving beside a home</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-stone-paving-and-front-entrance.webp" alt="Stone paving and front entrance" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-stone-paving-and-front-entrance.webp" width="1200" height="1600" alt="Stone paving and front entrance" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Stone paving and front entrance</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-patio-with-weeds-and-surface-growth.webp" alt="Patio with weeds and surface growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-patio-with-weeds-and-surface-growth.webp" width="1200" height="1600" alt="Patio with weeds and surface growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Patio with weeds and surface growth</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-outdoor-seating-area.webp" alt="Clean outdoor seating area" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-outdoor-seating-area.webp" width="1200" height="1600" alt="Clean outdoor seating area" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean outdoor seating area</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-stone-terrace-and-timber-deck.webp" alt="Clean stone terrace and timber deck" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-stone-terrace-and-timber-deck.webp" width="1200" height="1600" alt="Clean stone terrace and timber deck" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean stone terrace and timber deck</figcaption>
           </figure>
         </div>
@@ -511,7 +518,7 @@ export default function PatioCleaningPage() {
           </div>
           <div className="flex flex-col items-start gap-3 md:items-end">
             <p className="flex items-center gap-2 font-display text-xl uppercase">
-              <span className="flex text-primary" aria-label="5 out of 5 stars">
+              <span className="flex text-primary" role="img" aria-label="5 out of 5 stars">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-star h-5 w-5 fill-current" aria-hidden="true">
                   <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
                 </svg>

@@ -1,21 +1,27 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
+import JsonLd from "@/components/JsonLd";
+import { businessSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   "title": {
-    "absolute": "Contact Washzilla | Free Exterior Cleaning Quote"
+    "absolute": "Contact Washzilla | Free Cleaning Quote in Birmingham"
   },
-  "description": "Get a free, no-obligation quote from Washzilla for pressure washing, patios, driveways, roofs, gutters and commercial cleaning.",
+  "description": "Get a free, no-obligation quote in Birmingham for pressure washing, patios, driveways, roofs, gutters and commercial cleaning. Call 07745 424130.",
   "alternates": {
     "canonical": "https://washzilla.co.uk/contact"
   },
   "openGraph": {
+    "type": "website",
+    "images": ["/og-image.jpg"],
     "title": "Contact Washzilla",
     "description": "Request your free exterior cleaning quote today.",
     "url": "https://washzilla.co.uk/contact"
   },
   "twitter": {
+    "card": "summary_large_image",
+    "images": ["/og-image.jpg"],
     "title": "Contact Washzilla",
     "description": "Request your free exterior cleaning quote today."
   }
@@ -24,8 +30,9 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
+      <JsonLd data={businessSchema} />
       <section className="relative overflow-hidden">
-        <img src="/media/gutter-cleaning-eaves.jpg" alt="Gloved hand clearing leaves and moss from a white gutter" className="absolute inset-0 h-full w-full object-cover" />
+        <img src="/media/gutter-cleaning-eaves.jpg" width="1280" height="896" fetchPriority="high" alt="Gloved hand clearing leaves and moss from a white gutter" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24">
           <div>
@@ -148,7 +155,7 @@ export default function ContactPage() {
           </div>
           <div className="flex flex-col items-start gap-3 md:items-end">
             <p className="flex items-center gap-2 font-display text-xl uppercase">
-              <span className="flex text-primary" aria-label="5 out of 5 stars">
+              <span className="flex text-primary" role="img" aria-label="5 out of 5 stars">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-star h-5 w-5 fill-current" aria-hidden="true">
                   <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
                 </svg>

@@ -1,21 +1,27 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
+import JsonLd from "@/components/JsonLd";
+import { serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   "title": {
-    "absolute": "Pressure Washing | Washzilla"
+    "absolute": "Pressure Washing Birmingham | Homes & Business | Washzilla"
   },
-  "description": "Commercial-grade machines that blast years of grime off any hard surface. Professional pressure washing from Washzilla — free quotes, fully insured.",
+  "description": "Pressure washing in Birmingham with commercial-grade machines that lift years of grime off hard surfaces. Fully insured. Get your free quote today.",
   "alternates": {
     "canonical": "https://washzilla.co.uk/services/pressure-washing"
   },
   "openGraph": {
+    "type": "website",
+    "images": ["/og-image.jpg"],
     "title": "Pressure Washing | Washzilla",
     "description": "Commercial-grade machines that blast years of grime off any hard surface. Professional pressure washing from Washzilla — free quotes, fully insured.",
     "url": "https://washzilla.co.uk/services/pressure-washing"
   },
   "twitter": {
+    "card": "summary_large_image",
+    "images": ["/og-image.jpg"],
     "title": "Pressure Washing | Washzilla",
     "description": "Commercial-grade machines that blast years of grime off any hard surface. Professional pressure washing from Washzilla — free quotes, fully insured."
   }
@@ -24,8 +30,9 @@ export const metadata: Metadata = {
 export default function PressureWashingPage() {
   return (
     <>
+      <JsonLd data={serviceSchema("pressure-washing", "Pressure Washing")} />
       <section className="relative overflow-hidden">
-        <img src="/media/washzilla-clean-stone-terrace-beside-timber-decking.webp" alt="Clean stone terrace beside timber decking" className="absolute inset-0 h-full w-full object-cover" />
+        <img src="/media/washzilla-clean-stone-terrace-beside-timber-decking.webp" width="720" height="1280" fetchPriority="high" alt="Clean stone terrace beside timber decking" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
@@ -275,39 +282,39 @@ export default function PressureWashingPage() {
         </div>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-driveway-cleaning-on-site.webp" alt="Driveway cleaning on site" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-driveway-cleaning-on-site.webp" width="1200" height="1600" alt="Driveway cleaning on site" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Driveway cleaning on site</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-block-paving-driveway-before-cleaning.webp" alt="Block paving driveway before cleaning" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-block-paving-driveway-before-cleaning.webp" width="1200" height="1600" alt="Block paving driveway before cleaning" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Block paving driveway before cleaning</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-garden-paving-with-algae-growth.webp" alt="Garden paving with algae growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-garden-paving-with-algae-growth.webp" width="1200" height="1600" alt="Garden paving with algae growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Garden paving with algae growth</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-stone-patio-and-steps.webp" alt="Stone patio and steps" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-stone-patio-and-steps.webp" width="720" height="960" alt="Stone patio and steps" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Stone patio and steps</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" alt="Freshly cleaned block paving driveway" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" width="1200" height="1600" alt="Freshly cleaned block paving driveway" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Freshly cleaned block paving driveway</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-garden-steps-with-moss-growth.webp" alt="Garden steps with moss growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-garden-steps-with-moss-growth.webp" width="720" height="960" alt="Garden steps with moss growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Garden steps with moss growth</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-garden-paving-and-steps.webp" alt="Clean garden paving and steps" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-garden-paving-and-steps.webp" width="1200" height="1600" alt="Clean garden paving and steps" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean garden paving and steps</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-driveway-outside-a-brick-home.webp" alt="Clean driveway outside a brick home" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-driveway-outside-a-brick-home.webp" width="1200" height="1600" alt="Clean driveway outside a brick home" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean driveway outside a brick home</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-stone-paving-beside-a-home.webp" alt="Clean stone paving beside a home" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <img src="/media/washzilla-clean-stone-paving-beside-a-home.webp" width="1200" height="1600" alt="Clean stone paving beside a home" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean stone paving beside a home</figcaption>
           </figure>
         </div>
@@ -511,7 +518,7 @@ export default function PressureWashingPage() {
           </div>
           <div className="flex flex-col items-start gap-3 md:items-end">
             <p className="flex items-center gap-2 font-display text-xl uppercase">
-              <span className="flex text-primary" aria-label="5 out of 5 stars">
+              <span className="flex text-primary" role="img" aria-label="5 out of 5 stars">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-star h-5 w-5 fill-current" aria-hidden="true">
                   <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
                 </svg>

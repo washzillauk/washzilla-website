@@ -1,21 +1,27 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
+import JsonLd from "@/components/JsonLd";
+import { businessSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   "title": {
-    "absolute": "About Washzilla | Exterior Cleaning Specialists"
+    "absolute": "About Washzilla | Exterior Cleaning Company in Birmingham"
   },
-  "description": "Meet Washzilla — a hard-working exterior cleaning company obsessed with results, safety and doing the job properly.",
+  "description": "Meet Washzilla, an exterior cleaning company in Birmingham obsessed with results, safety and doing the job properly. Get your free quote today.",
   "alternates": {
     "canonical": "https://washzilla.co.uk/about"
   },
   "openGraph": {
+    "type": "website",
+    "images": ["/og-image.jpg"],
     "title": "About Washzilla",
     "description": "The story, values and standards behind Washzilla exterior pressure washing.",
     "url": "https://washzilla.co.uk/about"
   },
   "twitter": {
+    "card": "summary_large_image",
+    "images": ["/og-image.jpg"],
     "title": "About Washzilla",
     "description": "The story, values and standards behind Washzilla exterior pressure washing."
   }
@@ -24,8 +30,9 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={businessSchema} />
       <section className="relative overflow-hidden">
-        <img src="/media/washzilla-zilla-truck-outside-washzilla-premises.webp" alt="Zilla Truck outside Washzilla premises" className="absolute inset-0 h-full w-full object-cover" />
+        <img src="/media/washzilla-zilla-truck-outside-washzilla-premises.webp" width="1536" height="1024" fetchPriority="high" alt="Zilla Truck outside Washzilla premises" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
@@ -156,7 +163,7 @@ export default function AboutPage() {
           </div>
           <p className="mt-6 max-w-3xl text-lg text-muted-foreground">Not just a van with a pressure washer thrown in the back. The Zilla Truck brings our chemistry-led approach to your property: a dedicated chemical lab at the rear, professional-grade cleaning equipment at the front, and a team that knows how to put both to work.</p>
           <figure className="mt-10 grid items-center gap-8 lg:grid-cols-[1.4fr_1fr]">
-            <img src="/media/zilla-truck-setup.jpg" alt="Zilla Truck with open compartments showing professional cleaning equipment and treatment supplies" loading="lazy" className="h-auto w-full border-4 border-primary" />
+            <img src="/media/zilla-truck-setup.jpg" width="1200" height="1600" alt="Zilla Truck with open compartments showing professional cleaning equipment and treatment supplies" loading="lazy" className="h-auto w-full border-4 border-primary" />
             <figcaption>
               <p className="font-display text-3xl text-primary">The chemistry behind the clean.</p>
               <p className="mt-4 text-lg text-muted-foreground">The Zilla Truck, opened up and ready for work. Professional equipment and a dedicated chemical setup bring the Washzilla method right to your property.</p>
@@ -250,7 +257,7 @@ export default function AboutPage() {
         </div>
       </section>
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-24 lg:grid-cols-2">
-        <img src="/media/washzilla-chemistry-at-work.jpg" alt="Washzilla technician carefully applying a cleaning treatment to block paving" loading="lazy" className="max-h-[640px] w-full border-4 border-primary object-cover shadow-block" />
+        <img src="/media/washzilla-chemistry-at-work.jpg" width="933" height="1600" alt="Washzilla technician carefully applying a cleaning treatment to block paving" loading="lazy" className="max-h-[640px] w-full border-4 border-primary object-cover shadow-block" />
         <div>
           <div className="max-w-3xl">
             <p className="font-display text-lg uppercase tracking-widest text-accent">Our kit</p>
@@ -460,7 +467,7 @@ export default function AboutPage() {
           </div>
           <div className="flex flex-col items-start gap-3 md:items-end">
             <p className="flex items-center gap-2 font-display text-xl uppercase">
-              <span className="flex text-primary" aria-label="5 out of 5 stars">
+              <span className="flex text-primary" role="img" aria-label="5 out of 5 stars">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-star h-5 w-5 fill-current" aria-hidden="true">
                   <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
                 </svg>

@@ -9,7 +9,7 @@ export default function Footer() {
           <p className="mt-4 text-muted-foreground">Bold, no-nonsense exterior cleaning for homes and businesses. We don't do average — we do Washzilla clean.</p>
         </div>
         <div>
-          <h4 className="mb-4 text-2xl text-primary">Services</h4>
+          <h3 className="mb-4 text-2xl text-primary">Services</h3>
           <ul className="space-y-2">
             <li>
               <Link className="hover:text-accent" href="/services/pressure-washing">Pressure Washing</Link>
@@ -32,7 +32,7 @@ export default function Footer() {
           </ul>
         </div>
         <div>
-          <h4 className="mb-4 text-2xl text-primary">Explore</h4>
+          <h3 className="mb-4 text-2xl text-primary">Explore</h3>
           <ul className="space-y-2">
             <li>
               <Link className="hover:text-accent" href="/">Home</Link>
@@ -55,7 +55,7 @@ export default function Footer() {
           </ul>
         </div>
         <div>
-          <h4 className="mb-4 text-2xl text-primary">Get in touch</h4>
+          <h3 className="mb-4 text-2xl text-primary">Get in touch</h3>
           <ul className="space-y-3">
             <li>
               <a href="tel:+447745424130" className="flex items-center gap-2 hover:text-accent">
