@@ -19,9 +19,10 @@ export default function BlogPage() {
       <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Straight answers about exterior cleaning, with a bit of monster on the side.</p>
       <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map((post) => (
-          <Link key={post.slug} href={`/blog/${post.slug}`} className="border-2 border-border bg-card hover:border-accent">
+          <Link key={post.slug} href={`/blog/${post.slug}`} className="block border-2 border-border bg-card hover:border-accent">
             <img src={post.image} alt={post.alt} width="1200" height="1600" loading="lazy" className="aspect-[4/3] w-full object-cover" />
             <div className="p-6">
+              <p className="mb-2 font-display text-lg uppercase tracking-widest text-accent">{post.category}</p>
               <h2 className="text-2xl">{post.title}</h2>
               <p className="mt-3 text-muted-foreground">{post.excerpt}</p>
             </div>

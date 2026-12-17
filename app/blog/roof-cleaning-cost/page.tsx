@@ -140,6 +140,7 @@ export default function RoofCleaningCostPost() {
           />
           <p>That is the bit you scrolled here for, so it goes first. No “call us to discover the magic number”, no quiz, no email wall guarded by a small troll.</p>
           <p>Every price is fixed before we start. The figure on the quote is the figure on the invoice, which is a surprisingly thrilling sentence to anyone who has ever had building work done.</p>
+          <p>Not sure which size band your roof falls into? <Link className="underline" href="/contact">Send us a few photos for a fixed price</Link> and we will tell you, usually without anyone climbing anything.</p>
         </Section>
 
         <Section id="factors" heading="What moves the price up or down?">
@@ -172,6 +173,7 @@ export default function RoofCleaningCostPost() {
           <p>That is what ours includes. The gutter clear-out matters, because moss scraped off a roof has to land somewhere, and it has a real talent for choosing your downpipe.</p>
           <p>The photos matter too. You cannot see the back slope from the garden, unless your garden is unusually tall, so we show you.</p>
           <p>We also do not walk on your tiles. They are there to keep the rain out, not to be a dance floor. You can read the full 7-step method on our <Link className="underline" href="/services/roof-cleaning">roof cleaning page</Link>.</p>
+          <p>If you would rather see that list applied to your own roof, <Link className="underline" href="/contact">get your free roof cleaning quote</Link> and we will price every line of it before we start.</p>
           <Photo src="washzilla-clean-tiled-roof-at-sunset.webp" alt="Clean tiled roof photographed at sunset" caption="After: same job title, very different roof." />
         </Section>
 

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Render cleaning guide">
+<rect width="1200" height="675" fill="#060b1d"/>
+<rect x="0" y="0" width="1200" height="14" fill="#e91e8c"/>
+<g fill="none" stroke="#0aa5e8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -20)"><rect x="360" y="240" width="480" height="220"/><path d="M360 300 q40 -25 80 0 t80 0 t80 0 t80 0 t80 0 M360 360 q40 -25 80 0 t80 0 t80 0 t80 0 t80 0 M360 420 q40 -25 80 0 t80 0 t80 0 t80 0 t80 0"/></g>
+<rect x="60" y="480" width="138" height="44" fill="#e91e8c"/>
+<text x="78" y="512" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="28" fill="#fff" letter-spacing="2">RENDER</text>
+<text x="60" y="590" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="64" fill="#fff">RENDER CLEANING</text>
+<text x="60" y="650" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="64" fill="#fff">GUIDE</text>
+<text x="1140" y="650" text-anchor="end" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="34" fill="#0aa5e8" letter-spacing="2">WASHZILLA</text>
+</svg>

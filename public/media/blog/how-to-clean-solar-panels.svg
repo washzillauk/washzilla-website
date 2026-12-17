@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="How to clean solar panels">
+<rect width="1200" height="675" fill="#060b1d"/>
+<rect x="0" y="0" width="1200" height="14" fill="#e91e8c"/>
+<g fill="none" stroke="#0aa5e8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -20)"><circle cx="360" cy="270" r="48"/><path d="M360 190v-30M360 350v30M280 270h-30M440 270h30M303 213l-21-21M417 327l21 21M417 213l21-21M303 327l-21 21"/><path d="M560 330 L620 250 H780 L720 330 Z M690 330 L750 250 M650 330 L710 250 M760 330 L820 250 H940 L880 330 Z M800 410 L860 330 H1000 L940 410 Z"/></g>
+<rect x="60" y="480" width="240" height="44" fill="#e91e8c"/>
+<text x="78" y="512" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="28" fill="#fff" letter-spacing="2">SOLAR PANELS</text>
+<text x="60" y="590" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="64" fill="#fff">HOW TO CLEAN</text>
+<text x="60" y="650" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="64" fill="#fff">SOLAR PANELS</text>
+<text x="1140" y="650" text-anchor="end" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="34" fill="#0aa5e8" letter-spacing="2">WASHZILLA</text>
+</svg>
