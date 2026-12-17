@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { posts } from "@/lib/posts";
 
-// Hidden from search until the first post is published: then remove `robots` and add /blog to app/sitemap.ts.
 export const metadata: Metadata = {
   title: { absolute: "Exterior Cleaning Blog | Washzilla" },
   description: "Exterior cleaning advice from Washzilla in Birmingham and the West Midlands.",
   alternates: { canonical: "https://washzilla.co.uk/blog" },
-  robots: { index: false, follow: true },
 };
 
 export default function BlogPage() {
@@ -17,8 +16,19 @@ export default function BlogPage() {
         {"Washzilla "}
         <span className="text-accent">blog.</span>
       </h1>
-      <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Our first posts are on the way. In the meantime, see real jobs in our case studies or ask us for a free quote.</p>
-      <div className="mt-8 flex flex-wrap gap-4">
+      <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Straight answers about exterior cleaning, with a bit of monster on the side.</p>
+      <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        {posts.map((post) => (
+          <Link key={post.slug} href={`/blog/${post.slug}`} className="border-2 border-border bg-card hover:border-accent">
+            <img src={post.image} alt={post.alt} width="1200" height="1600" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+            <div className="p-6">
+              <h2 className="text-2xl">{post.title}</h2>
+              <p className="mt-3 text-muted-foreground">{post.excerpt}</p>
+            </div>
+          </Link>
+        ))}
+      </div>
+      <div className="mt-12 flex flex-wrap gap-4">
         <Link className="bg-accent px-6 py-3 font-display text-xl uppercase text-accent-foreground shadow-block-blue" href="/contact">Get a free quote</Link>
         <Link className="border-2 border-foreground px-6 py-3 font-display text-xl uppercase" href="/case-studies">Case studies</Link>
       </div>

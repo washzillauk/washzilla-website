@@ -130,7 +130,7 @@ export default function RoofCleaningPage() {
           <div>
             <p className="font-display text-lg uppercase tracking-widest text-accent">Honest prices</p>
             <h2 className="mt-2 text-4xl md:text-6xl">How much does roof cleaning cost in Birmingham?</h2>
-            <p className="mt-6 max-w-2xl text-lg">A typical house roof clean costs £700 to £900. The exact figure depends on the size of the roof and how much moss is on it. Send us a few photos and we'll give you a fixed quote, usually within 24 hours. You pay when the job is done.</p>
+            <p className="mt-6 max-w-2xl text-lg">A typical house roof clean costs £700 to £900. The exact figure depends on the size of the roof and how much moss is on it. Send us a few photos and we'll give you a fixed quote, usually within 24 hours. You pay when the job is done. <Link className="underline" href="/blog/roof-cleaning-cost">What affects roof cleaning cost?</Link></p>
           </div>
           <div className="h-fit border-4 border-ink p-8">
             <p className="font-display text-xl uppercase">Typical house roof</p>
