@@ -73,12 +73,12 @@ export default function Footer() {
               </a>
             </li>
             <li>
-              <a href="mailto:washzillauk@gmail.com" className="flex items-center gap-2 hover:text-accent">
+              <a href="mailto:hello@washzilla.co.uk" className="flex items-center gap-2 hover:text-accent">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-mail h-4 w-4" aria-hidden="true">
                   <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
                   <rect x="2" y="4" width="20" height="16" rx="2" />
                 </svg>
-                washzillauk@gmail.com
+                hello@washzilla.co.uk
               </a>
             </li>
             <li>

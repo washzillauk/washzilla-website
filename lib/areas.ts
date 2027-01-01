@@ -808,21 +808,6 @@ areaPages.push(...([
             "Lyndsey Sharp"
           ]
         ]
-      },
-      {
-        "t": "photos",
-        "h": "Ridge and tile work",
-        "tone": "card",
-        "imgs": [
-          [
-            "washzilla-clean-roof-tiles-and-ridge.webp",
-            "Ridge and tiles cleared"
-          ],
-          [
-            "washzilla-clean-dormer-roof.webp",
-            "Dormer roof after cleaning"
-          ]
-        ]
       }
     ],
     "faqTitle": "Asked about Nuneaton roofs",

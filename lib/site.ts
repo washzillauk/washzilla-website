@@ -3,7 +3,7 @@ export const site = {
   url: "https://washzilla.co.uk",
   phone: "07745 424130",
   phoneHref: "tel:+447745424130",
-  email: "washzillauk@gmail.com",
+  email: "hello@washzilla.co.uk",
   facebook: "https://www.facebook.com/WashzillaUK",
   instagram: "https://www.instagram.com/washzilla_uk/",
 };

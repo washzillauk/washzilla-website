@@ -286,7 +286,7 @@ export default function GalleryPage() {
                 </div>
               </div>
             </a>
-            <a href="mailto:washzillauk@gmail.com" rel="noreferrer">
+            <a href="mailto:hello@washzilla.co.uk" rel="noreferrer">
               <div className="flex items-center gap-4 border-2 border-border bg-card p-5 hover:border-primary">
                 <span className="bg-primary p-3 text-primary-foreground">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-mail h-6 w-6" aria-hidden="true">
@@ -296,7 +296,7 @@ export default function GalleryPage() {
                 </span>
                 <div>
                   <p className="font-display uppercase text-accent">Email</p>
-                  <p className="text-lg font-semibold">washzillauk@gmail.com</p>
+                  <p className="text-lg font-semibold">hello@washzilla.co.uk</p>
                 </div>
               </div>
             </a>
