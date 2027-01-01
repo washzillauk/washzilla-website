@@ -1,6 +1,5 @@
 import type { Post } from "./types";
 
-const hpm = "https://hpmiom.simdif.com/care_and_maintenance.html";
 const smart = "https://www.smartseal.co.uk/patio/premium-resin-bound-cleaner.htm";
 const pure = "https://puresealservices.co.uk/the-complete-guide-to-driveway-cleaning-maintenance-in-the-uk/";
 
@@ -22,8 +21,7 @@ export const post: Post = {
       h: "What do resin suppliers say about pressure?",
       blocks: [
         { t: "p", x: "Advice is consistent: gentle, and read your installer's care sheet before anything else." },
-        { t: "p", x: "A resin bound gravel installer, HPM, gives specific figures: a fan setting at a [maximum of 150 bar (about 2,200 psi), with the nozzle at least 200 mm from the surface](" + hpm + "), and no concentrated jet on the resin." },
-        { t: "p", x: "These come from one installer's care guide, not a universal standard. Your installer's own care sheet beats any blog, including this one." },
+        { t: "p", x: "Pressure limits differ between installers, so use the figure on your own care sheet. If you do not have one, ask for it before using a pressure washer, and avoid a concentrated jet." },
       ],
     },
     {
@@ -53,7 +51,7 @@ export const post: Post = {
     },
   ],
   faqs: [
-    ["Can you pressure wash a resin driveway?", "Yes, with limits. One installer's care guide suggests a fan setting at moderate pressure, with the nozzle well back and no concentrated jet. Check yours."],
+    ["Can you pressure wash a resin driveway?", "Yes, with limits. Use a fan setting at low pressure, keep the nozzle well back and avoid a concentrated jet. Check your installer's care sheet first."],
     ["What removes algae from resin?", "A cleaner made for resin, plus gentle washing. Check your installer's guidance first."],
     ["How often should a resin driveway be cleaned?", "Regular sweeping and washing is the main maintenance. Treat algae when it appears."],
     ["Will cleaning void my resin driveway warranty?", "It can if you use unapproved products or excess pressure. Check your installer's terms."],

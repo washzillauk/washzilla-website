@@ -5,6 +5,7 @@ import AreaLinks from "@/components/AreaLinks";
 import QuoteForm from "@/components/QuoteForm";
 import RoofExtras from "@/components/RoofExtras";
 import JsonLd from "@/components/JsonLd";
+import Guides from "@/components/Guides";
 import { serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -350,6 +351,7 @@ export default function RoofCleaningPage() {
         </div>
       </section>
       <AreaLinks service="roof-cleaning" />
+      <Guides slugs={["how-to-remove-moss-from-a-roof","how-often-should-you-clean-your-roof","how-to-clean-a-conservatory-roof","how-to-clean-solar-panels"]} />
       <section className="mx-auto max-w-7xl px-4 pb-24">
         <h2 className="text-4xl">Other services</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">

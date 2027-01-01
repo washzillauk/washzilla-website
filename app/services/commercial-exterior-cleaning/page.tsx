@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
 import JsonLd from "@/components/JsonLd";
+import Guides from "@/components/Guides";
+import { cladding, sectors } from "@/lib/sectors";
 import { serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -379,6 +381,15 @@ export default function CommercialExteriorCleaningPage() {
           </details>
         </div>
       </section>
+      <section className="mx-auto max-w-7xl px-4 py-16">
+        <h2 className="text-4xl md:text-5xl">Commercial cleaning by type of site</h2>
+        <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {[cladding, ...sectors].map((s) => (
+            <li key={s.slug}><Link className="block h-full border-2 border-border p-5 font-display text-2xl uppercase hover:border-accent" href={s.path}>{s.name}</Link></li>
+          ))}
+        </ul>
+      </section>
+      <Guides slugs={["graffiti-removal-guide","car-park-cleaning","commercial-gutter-cleaning"]} />
       <section className="mx-auto max-w-7xl px-4 pb-24">
         <h2 className="text-4xl">Other services</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
 import JsonLd from "@/components/JsonLd";
+import Guides from "@/components/Guides";
 import { serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -40,7 +41,7 @@ export default function PressureWashingPage() {
             <p className="mb-3"><Link href="/services" className="text-sm underline">All services</Link></p>
             <p className="mb-4 inline-block bg-accent px-3 py-1 font-display text-lg uppercase text-accent-foreground">Pressure Washing</p>
             <h1 className="max-w-4xl text-5xl md:text-6xl lg:text-7xl">Pressure washing Birmingham: brute force. Total control.</h1>
-            <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Commercial-grade machines that blast years of grime off any hard surface.</p>
+            <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Commercial-grade machines that blast years of grime off any hard surface. Covering Birmingham, Solihull, Shirley and Wythall.</p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link className="inline-flex items-center justify-center gap-2 px-6 py-3 font-display text-xl uppercase tracking-wide transition-transform hover:-translate-y-0.5 bg-accent text-accent-foreground shadow-block-blue" href="/contact">Get a free quote</Link>
               <a href="tel:+447745424130" className="inline-flex items-center gap-2 border-2 border-foreground px-6 py-3 font-display text-xl uppercase">
@@ -379,6 +380,7 @@ export default function PressureWashingPage() {
           </details>
         </div>
       </section>
+      <Guides slugs={["how-to-clean-composite-decking","how-to-clean-a-resin-driveway","graffiti-removal-guide"]} />
       <section className="mx-auto max-w-7xl px-4 pb-24">
         <h2 className="text-4xl">Other services</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">

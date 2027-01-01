@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
 import JsonLd from "@/components/JsonLd";
+import Guides from "@/components/Guides";
 import { serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -335,6 +336,7 @@ export default function GutterCleaningPage() {
           </details>
         </div>
       </section>
+      <Guides slugs={["how-to-clean-fascias-and-soffits","how-to-clean-a-conservatory-roof","how-to-clean-solar-panels"]} />
       <section className="mx-auto max-w-7xl px-4 pb-24">
         <h2 className="text-4xl">Other services</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">

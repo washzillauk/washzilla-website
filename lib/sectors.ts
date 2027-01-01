@@ -1,0 +1,177 @@
+// Commercial pages by type of business, plus cladding. Every claim here must already be true of Washzilla.
+export type Sector = {
+  slug: string;
+  path: string;
+  name: string; // link label
+  title: string;
+  description: string;
+  h1: string;
+  intro: string;
+  image: string;
+  alt: string;
+  why: { h: string; p: string[] };
+  areas: [string, string][]; // what we clean here
+  planning: { h: string; p: string };
+  faqs: [string, string][];
+};
+
+const sector = (s: Omit<Sector, "path">): Sector => ({ ...s, path: `/services/commercial-exterior-cleaning/${s.slug}` });
+
+export const sectors: Sector[] = [
+  sector({
+    slug: "care-homes",
+    name: "Care homes",
+    title: "Care Home Exterior Cleaning Birmingham | Washzilla",
+    description: "Exterior cleaning for care homes in Birmingham and the West Midlands: paths, ramps, patios, gutters and roofs, planned around your residents.",
+    h1: "Care home exterior cleaning in Birmingham",
+    intro: "Clean, safer paths and gardens for residents, staff and visitors, planned around the rhythm of your home.",
+    image: "washzilla-clean-garden-paving-and-steps.webp",
+    alt: "Clean garden paving and steps",
+    why: { h: "Green paving is a slip risk", p: ["Algae and moss build up on shaded paths, ramps and patios, which are often the places residents use most. A slip there matters far more than a dull finish.", "We agree which doors and walkways must stay open, then clean one area at a time so there is always a way round."] },
+    areas: [["Paths and ramps", "Routes between doors, parking and garden."], ["Resident patios", "Seating areas brought back for use."], ["Entrances", "The first thing families see."], ["Gutters", "Cleared from the ground, up to 3 storeys."], ["Roofs", "Moss removal and biocide treatment."], ["Bin stores", "Degreased and washed down."]],
+    planning: { h: "Working around residents", p: "Tell us about mealtimes, rest periods, visiting hours and any rooms where noise is a problem. We plan the order of work around them, and send risk assessments and method statements before we start." },
+    faqs: [["Can residents stay inside while you work?", "Usually, yes. This is outside work. We agree which doors and paths are closed, and for how long, before we begin."], ["Can you work in sections?", "Yes. One area at a time keeps another route open."], ["Do you offer regular visits?", "Yes, weekly, monthly or quarterly maintenance schedules."]],
+  }),
+  sector({
+    slug: "schools",
+    name: "Schools and colleges",
+    title: "School Exterior Cleaning Birmingham | Washzilla",
+    description: "School and college exterior cleaning in Birmingham: playgrounds, paths, entrances, gutters and roofs, booked for holidays, weekends or evenings.",
+    h1: "School exterior cleaning in Birmingham",
+    intro: "Playgrounds, paths and buildings cleaned when the children are not there.",
+    image: "washzilla-clean-stone-courtyard-paving.webp",
+    alt: "Clean stone courtyard paving",
+    why: { h: "Playgrounds take a beating", p: ["Chewing gum, moss in shaded corners and green film on steps all build up over a term.", "Holidays and weekends give a clear site, so that is when we suggest doing the larger jobs."] },
+    areas: [["Playgrounds", "Hard surfaces washed and gum removed."], ["Paths and steps", "Algae and moss taken off walking routes."], ["Entrances", "Doorways and reception approaches."], ["Graffiti", "Removed from walls and shutters."], ["Gutters", "Cleared from the ground, up to 3 storeys."], ["Roofs", "Moss removal and biocide treatment."]],
+    planning: { h: "Booking around term dates", p: "Send us your half term and holiday dates and we quote to fit them. Risk assessments and method statements are supplied before any work, ready for your site manager or business manager." },
+    faqs: [["Can you work during the school holidays?", "Yes, and it is usually the easiest time. Weekends and evenings are also available."], ["Do you clean playground surfaces?", "Yes. We match pressure and method to the surface, so tell us what yours is or send photos."], ["Do you provide RAMS?", "Yes, risk assessments and method statements are provided for every commercial job."]],
+  }),
+  sector({
+    slug: "hotels",
+    name: "Hotels and hospitality",
+    title: "Hotel Exterior Cleaning Birmingham | Washzilla",
+    description: "Hotel exterior cleaning in Birmingham: entrances, terraces, car parks, render and cladding, cleaned early or late so guests are not disturbed.",
+    h1: "Hotel exterior cleaning in Birmingham",
+    intro: "Guests judge the building before they reach reception. We clean it without getting in their way.",
+    image: "washzilla-clean-stone-terrace-and-timber-deck.webp",
+    alt: "Clean stone terrace and timber deck",
+    why: { h: "Your front door is your advert", p: ["Stained paving, marked render and a green terrace show up in guests' photos as well as in person.", "We work early mornings, evenings and weekends, and plan noisy jobs away from occupied rooms where the site allows."] },
+    areas: [["Entrance and drop-off", "Paving, steps and canopies."], ["Terraces and decking", "Outdoor seating made usable again."], ["Car parks", "Oil, tyre marks and litter staining."], ["Render and cladding", "Soft washed to suit the surface."], ["Gutters", "Cleared from the ground, up to 3 storeys."], ["Bin areas", "Degreased and washed down."]],
+    planning: { h: "Fitting round your guests", p: "Tell us check-out and check-in times, event days and which rooms face the work. We agree the order and hours on a site visit, then send a photo report when it is done." },
+    faqs: [["Can you clean before guests are up?", "We work early mornings, but we keep loud equipment away from bedrooms at unsociable hours."], ["Do you clean terraces and decking?", "Yes, both, with a method chosen for stone or timber."], ["Can you cover more than one property?", "Yes, we can schedule cleans across multiple locations."]],
+  }),
+  sector({
+    slug: "restaurants",
+    name: "Restaurants and pubs",
+    title: "Restaurant and Pub Exterior Cleaning Birmingham",
+    description: "Exterior cleaning for restaurants, pubs and takeaways in Birmingham: gum, grease, bin stores, beer gardens and shop fronts, outside opening hours.",
+    h1: "Restaurant exterior cleaning in Birmingham",
+    intro: "Grease, gum and bin store grime removed while you are closed.",
+    image: "washzilla-clean-outdoor-seating-area.webp",
+    alt: "Clean outdoor seating area",
+    why: { h: "Customers notice the pavement", p: ["Gum at the door, grease by the kitchen exit and a slippery beer garden all say something about the kitchen, fairly or not.", "Hot-water pressure washing lifts grease and gum that cold water leaves behind."] },
+    areas: [["Shop fronts", "Frontage and entrance paving."], ["Outdoor seating", "Patios and beer gardens."], ["Bin stores", "Grease and food residue washed away."], ["Drive-thru lanes", "Oil and tyre marks."], ["Chewing gum", "Lifted with hot water."], ["Graffiti", "Removed from walls and shutters."]],
+    planning: { h: "Before you open, or after you close", p: "Give us your opening hours and delivery times. We plan around them and agree where run-off and drains are before any washing starts." },
+    faqs: [["Do you clean bin stores?", "Yes, including drive-thru bin stores."], ["Can you remove grease from paving?", "Yes, with hot water and a degreaser suited to the surface. Old stains may fade rather than vanish, and we say so first."], ["Can you work at night?", "We work evenings and early mornings. Tell us what your neighbours allow."]],
+  }),
+  sector({
+    slug: "offices",
+    name: "Offices and business parks",
+    title: "Office and Business Park Exterior Cleaning Birmingham",
+    description: "Exterior cleaning for offices and business parks in Birmingham: entrances, car parks, cladding and gutters, as a one-off clean or a contract.",
+    h1: "Office exterior cleaning in Birmingham",
+    intro: "Keep the entrance, car park and frontage looking looked after, on a schedule you can budget for.",
+    image: "washzilla-commercial-shutter-after-graffiti-removal.webp",
+    alt: "Commercial shutter after graffiti removal",
+    why: { h: "Little and often costs less effort", p: ["Algae, moss and marks are far easier to remove when they have not had years to settle.", "A maintenance schedule keeps the site steady, and you are not chasing quotes each time it looks tired."] },
+    areas: [["Entrances", "Paving, steps and doorways."], ["Car parks", "Bays, walkways and kerbs."], ["Cladding and signage", "Soft washed."], ["Gutters", "Cleared from the ground, up to 3 storeys."], ["Bin stores", "Washed down."], ["Roofs", "Moss and lichen removal."]],
+    planning: { h: "Weekly, monthly or quarterly", p: "We survey the site once, agree what gets cleaned how often, and send before and after photos for your facilities records." },
+    faqs: [["Can you work at weekends?", "Yes, weekends, evenings and early mornings are available."], ["Do you do one-off cleans?", "Yes. A contract is optional."], ["Will you send documents for our supplier file?", "Yes, insurance details, risk assessments and method statements."]],
+  }),
+  sector({
+    slug: "industrial-units",
+    name: "Industrial and warehouses",
+    title: "Industrial and Warehouse Exterior Cleaning Birmingham",
+    description: "Industrial and warehouse exterior cleaning in Birmingham: yards, loading bays, cladding, roofs, skylights and gutters, with RAMS provided.",
+    h1: "Industrial and warehouse exterior cleaning in Birmingham",
+    intro: "Yards, cladding, roofs and gutters cleaned around your shifts and deliveries.",
+    image: "washzilla-marked-commercial-entrance.webp",
+    alt: "Marked commercial entrance",
+    why: { h: "Blocked gutters reach your stock", p: ["On a large roof, a blocked gutter or outlet can send water indoors quickly.", "Oil and grime in yards and loading bays also make footing worse for staff and drivers."] },
+    areas: [["Yards and loading bays", "Oil, tyre marks and built-up dirt."], ["Cladding", "Algae and traffic film removed."], ["Roofs and skylights", "Quoted after a site visit."], ["Gutters", "Ground-based clearing up to 3 storeys."], ["Bin and waste areas", "Washed down."], ["Offices and entrances", "The frontage visitors see."]],
+    planning: { h: "Access first", p: "We visit to check roof type, heights, access, drainage and vehicle movements. The method statement is written from that visit, so it describes your site rather than a generic one." },
+    faqs: [["Do you clean roofs and skylights?", "Yes, we quote them. Fragile roofs need the access method agreed first."], ["Can we stay operational?", "Usually. We agree exclusion zones and timings around your deliveries."], ["How much does it cost?", "It depends on area, height and access, so we quote after seeing it."]],
+  }),
+  sector({
+    slug: "public-sector",
+    name: "Councils and public sector",
+    title: "Public Sector Exterior Cleaning Birmingham | Washzilla",
+    description: "Exterior cleaning for councils and public buildings in the West Midlands: paving, graffiti, gum, gutters and roofs, with RAMS and photo reports.",
+    h1: "Public sector cleaning in Birmingham and the West Midlands",
+    intro: "Outdoor cleaning for public buildings and spaces, documented from survey to sign-off.",
+    image: "washzilla-graffiti-on-commercial-shutters.webp",
+    alt: "Graffiti on commercial shutters",
+    why: { h: "Paperwork matters as much as the clean", p: ["Public buyers need to show what was done, where and how it was controlled.", "We supply insurance details, risk assessments and method statements before work, and before and after photos after it."] },
+    areas: [["Paved areas", "Walkways, forecourts and steps."], ["Graffiti", "Removed from brick, shutters and glass."], ["Chewing gum", "Hot-water removal."], ["Buildings", "Render, cladding and stonework soft washed."], ["Gutters", "Cleared from the ground, up to 3 storeys."], ["Roofs", "Moss removal and biocide treatment."]],
+    planning: { h: "Quotes and scheduled work", p: "Send the site list and specification and we quote it. Work can be one-off or on a weekly, monthly or quarterly schedule, including out of hours in busy public areas." },
+    faqs: [["Can you quote against our specification?", "Yes, send it with photos or ask for a site visit."], ["Can you cover several sites?", "Yes, we can schedule cleans across multiple locations."], ["Can you work out of hours?", "Yes, early mornings, evenings and weekends."]],
+  }),
+  sector({
+    slug: "vehicle-dealerships",
+    name: "Dealerships and transport",
+    title: "Forecourt Cleaning Birmingham | Dealerships and Depots",
+    description: "Forecourt and yard cleaning in Birmingham for car dealerships, garages and transport depots: oil, tyre marks, cladding and signage. Free quote.",
+    h1: "Forecourt cleaning in Birmingham",
+    intro: "Forecourts, showroom frontages and depot yards cleared of oil, tyre marks and grime.",
+    image: "washzilla-residential-driveway-and-front-garden.webp",
+    alt: "Cleaned block paved driveway",
+    why: { h: "Clean cars on a dirty forecourt", p: ["Stock looks better on a clean surface, and customers walk across it to reach you.", "In workshops and depots, oil build-up is also underfoot all day."] },
+    areas: [["Forecourts", "Display and customer areas."], ["Workshop aprons", "Oil and grease."], ["Depot yards", "Vehicle bays and walkways."], ["Cladding and signage", "Soft washed."], ["Chewing gum", "Hot-water removal."], ["Gutters", "Cleared from the ground, up to 3 storeys."]],
+    planning: { h: "Moving stock and water", p: "We agree which bays are cleared when, so vehicles move once. Drainage and interceptors are checked at the site visit before any oily area is washed." },
+    faqs: [["Will oil stains come out completely?", "Fresh ones often do. Deep old stains usually fade but can leave a shadow, and we tell you that before starting."], ["Can you work while we are closed?", "Yes, evenings, weekends and early mornings."], ["Do you need the cars moved?", "Yes, from the section being washed."]],
+  }),
+  sector({
+    slug: "construction",
+    name: "Builders and developers",
+    title: "Post-Construction Exterior Cleaning Birmingham",
+    description: "Post-build exterior cleaning in Birmingham for builders and developers: paving, brickwork, render, windows and roofs cleaned ready for handover.",
+    h1: "Post-construction exterior cleaning in Birmingham",
+    intro: "Take the site off the building before you hand it over.",
+    image: "washzilla-clean-tiled-extension-roof.webp",
+    alt: "Clean tiled extension roof",
+    why: { h: "Handover is when it gets looked at", p: ["Mud, dust and splashes on paving, walls and glass distract from good work.", "New surfaces can be marked by the wrong pressure or chemical, so we choose the method by material."] },
+    areas: [["Paving and drives", "Mud and site dirt."], ["Brickwork", "Chemical clean where the brick suits it."], ["Render", "Soft washed."], ["Windows and frames", "External glass."], ["Roofs", "Debris and staining."], ["Gutters", "Cleared of site waste."]],
+    planning: { h: "Working to your programme", p: "Tell us the handover date and what other trades are still on site. We quote new and refurbished buildings, single plots or a whole development." },
+    faqs: [["Can you clean brickwork after building work?", "Yes, brick and mortar type decide the method, so we test a small area first."], ["Do you clean new render?", "Yes, gently, once your renderer says it has cured."], ["Do you provide RAMS?", "Yes, before work starts."]],
+  }),
+  sector({
+    slug: "property-management",
+    name: "Property managers and landlords",
+    title: "Property Management Exterior Cleaning Birmingham",
+    description: "Exterior cleaning for property managers, letting agents and landlords in Birmingham: gutters, roofs, paths and car parks, with photo reports.",
+    h1: "Property management cleaning in Birmingham",
+    intro: "One contractor for gutters, roofs, paths and car parks, with photos you can pass on to owners and residents.",
+    image: "washzilla-clean-porch-roof-and-gutter-line.webp",
+    alt: "Clean porch roof and gutter line",
+    why: { h: "Proof you can forward", p: ["Owners and residents want to know the work was done. Before and after photos answer that without a site trip.", "Planned gutter and path cleaning also heads off the calls that arrive when water or moss becomes a problem."] },
+    areas: [["Gutters", "Cleared from the ground, up to 3 storeys."], ["Roofs", "Moss removal and biocide treatment."], ["Paths and parking", "Shared surfaces washed."], ["Bin stores", "Degreased and washed down."], ["Graffiti", "Removed from walls and shutters."], ["End of tenancy", "Patios and drives ready to let."]],
+    planning: { h: "Portfolios and single blocks", p: "Send addresses and what each needs. We can quote them together and set a weekly, monthly or quarterly schedule." },
+    faqs: [["Do we need someone on site?", "Often not, if we have access to what needs cleaning. We confirm this with the quote."], ["Can you cover several properties?", "Yes, we schedule cleans across multiple locations."], ["Can you quote from photos?", "For smaller jobs, yes. Larger sites get a visit."]],
+  }),
+];
+
+export const cladding: Sector = {
+  slug: "cladding-cleaning",
+  path: "/services/cladding-cleaning",
+  name: "Cladding cleaning",
+  title: "Cladding Cleaning Birmingham | West Midlands | Washzilla",
+  description: "Cladding cleaning in Birmingham and the West Midlands: algae, dirt and traffic film soft washed from commercial and industrial buildings.",
+  h1: "Cladding cleaning in Birmingham",
+  intro: "Algae, dirt and traffic film washed off commercial and industrial cladding, with chemistry doing the work before pressure.",
+  image: "washzilla-marked-commercial-entrance.webp",
+  alt: "Marked commercial entrance",
+  why: { h: "Why soft wash cladding", p: ["Coated metal and composite panels have a finish that a close, high-pressure jet can strip or force water behind.", "We apply a cleaner suited to the surface, give it time to work, then rinse at low pressure."] },
+  areas: [["Metal cladding", "Profiled and flat coated sheets."], ["Composite panels", "Gentle clean and rinse."], ["Render", "Algae and black streaks."], ["Signage and fascias", "Traffic film removed."], ["Graffiti", "Removed where the coating allows."], ["Gutters", "Cleared from the ground, up to 3 storeys."]],
+  planning: { h: "How a cladding clean runs", p: "We visit, check the panel type, height, access and drainage, and test a small patch. You get a quote with risk assessments and a method statement, then before and after photos when the work is done." },
+  faqs: [["How much does cladding cleaning cost?", "It depends on area, height, access and how dirty it is, so we quote after seeing it."], ["Will cleaning damage the coating?", "We test a small area first and use low pressure. Panels already chalking or peeling are pointed out before we start."], ["Do you cover the West Midlands?", "Yes, Birmingham, Wolverhampton, Coventry, Solihull, Dudley, Walsall and nearby."], ["Can you work out of hours?", "Yes, early mornings, evenings and weekends."]],
+};

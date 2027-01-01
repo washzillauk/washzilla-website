@@ -4,6 +4,7 @@ import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
 import { SevenSteps } from "@/components/RoofExtras";
 import JsonLd from "@/components/JsonLd";
+import Guides from "@/components/Guides";
 import { serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -343,6 +344,7 @@ export default function CommercialRoofCleaningPage() {
           </details>
         </div>
       </section>
+      <Guides slugs={["commercial-roof-cleaning-cost","how-often-should-you-clean-your-roof","how-to-clean-solar-panels"]} />
       <section className="mx-auto max-w-7xl px-4 pb-24">
         <h2 className="text-4xl">Other services</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
