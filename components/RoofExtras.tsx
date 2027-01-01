@@ -1,3 +1,4 @@
+import Image from "next/image";
 import BeforeAfter from "@/components/BeforeAfter";
 
 // Shared sections for every domestic roof cleaning page: proof, process, price, guarantee and top-up.
@@ -7,7 +8,7 @@ export function SevenSteps() {
     <section className="mx-auto max-w-5xl px-4 py-16">
       <h2 className="text-4xl md:text-5xl">Our 7-step roof clean</h2>
       <a href="/media/washzilla-roof-seven-steps.webp" target="_blank" rel="noreferrer" className="mt-8 block border-4 border-primary shadow-block">
-        <img src="/media/washzilla-roof-seven-steps.webp" width="1536" height="1024" loading="lazy" className="h-auto w-full" alt="The 7-step Washzilla roof system: analysis, manual moss scrape, pre-treatment, low-pressure clean, neutralising rinse, biocide treatment and final inspection" />
+        <Image sizes="(min-width: 1152px) 1152px, 100vw" src="/media/washzilla-roof-seven-steps.webp" width="1536" height="1024" loading="lazy" className="h-auto w-full" alt="The 7-step Washzilla roof system: analysis, manual moss scrape, pre-treatment, low-pressure clean, neutralising rinse, biocide treatment and final inspection" />
       </a>
       <p className="mt-4 text-muted-foreground">Tap the picture to see it full size.</p>
     </section>

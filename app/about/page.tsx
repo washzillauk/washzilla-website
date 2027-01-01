@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
@@ -32,7 +33,7 @@ export default function AboutPage() {
     <>
       <JsonLd data={businessSchema} />
       <section className="relative overflow-hidden">
-        <img src="/media/washzilla-zilla-truck-outside-washzilla-premises.webp" width="1536" height="1024" fetchPriority="high" alt="Zilla Truck outside Washzilla premises" className="absolute inset-0 h-full w-full object-cover" />
+        <Image sizes="100vw" src="/media/washzilla-zilla-truck-outside-washzilla-premises.webp" width="1536" height="1024" fetchPriority="high" loading="eager" alt="Zilla Truck outside Washzilla premises" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
@@ -163,7 +164,7 @@ export default function AboutPage() {
           </div>
           <p className="mt-6 max-w-3xl text-lg text-muted-foreground">Not just a van with a pressure washer thrown in the back. The Zilla Truck brings our chemistry-led approach to your property: a dedicated chemical lab at the rear, professional-grade cleaning equipment at the front, and a team that knows how to put both to work.</p>
           <figure className="mt-10 grid items-center gap-8 lg:grid-cols-[1.4fr_1fr]">
-            <img src="/media/zilla-truck-setup.jpg" width="1200" height="1600" alt="Zilla Truck with open compartments showing professional cleaning equipment and treatment supplies" loading="lazy" className="h-auto w-full border-4 border-primary" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/zilla-truck-setup.jpg" width="1200" height="1600" alt="Zilla Truck with open compartments showing professional cleaning equipment and treatment supplies" loading="lazy" className="h-auto w-full border-4 border-primary" />
             <figcaption>
               <p className="font-display text-3xl text-primary">The chemistry behind the clean.</p>
               <p className="mt-4 text-lg text-muted-foreground">The Zilla Truck, opened up and ready for work. Professional equipment and a dedicated chemical setup bring the Washzilla method right to your property.</p>
@@ -257,7 +258,7 @@ export default function AboutPage() {
         </div>
       </section>
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-24 lg:grid-cols-2">
-        <img src="/media/washzilla-chemistry-at-work.jpg" width="933" height="1600" alt="Washzilla technician carefully applying a cleaning treatment to block paving" loading="lazy" className="max-h-[640px] w-full border-4 border-primary object-cover shadow-block" />
+        <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-chemistry-at-work.jpg" width="933" height="1600" alt="Washzilla technician carefully applying a cleaning treatment to block paving" loading="lazy" className="max-h-[640px] w-full border-4 border-primary object-cover shadow-block" />
         <div>
           <div className="max-w-3xl">
             <p className="font-display text-lg uppercase tracking-widest text-accent">Our kit</p>

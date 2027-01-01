@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
@@ -37,7 +38,7 @@ export default function CommercialRoofCleaningPage() {
     <>
       <JsonLd data={serviceSchema("commercial-roof-cleaning", "Commercial Roof Cleaning")} />
       <section className="relative overflow-hidden">
-        <img src="/media/washzilla-clean-roof-tiles-and-ridge.webp" width="1200" height="1600" fetchPriority="high" alt="Clean roof tiles and ridge" className="absolute inset-0 h-full w-full object-cover" />
+        <Image sizes="100vw" src="/media/washzilla-clean-roof-tiles-and-ridge.webp" width="1200" height="1600" fetchPriority="high" loading="eager" alt="Clean roof tiles and ridge" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
@@ -274,15 +275,15 @@ export default function CommercialRoofCleaningPage() {
         </div>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-roof-tiles-with-moss-growth.webp" width="1200" height="1600" alt="Moss on a house roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-roof-tiles-with-moss-growth.webp" width="1200" height="1600" alt="Moss on a house roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Moss on a house roof</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-tiled-extension-roof.webp" width="1200" height="1600" alt="Cleaned extension roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-tiled-extension-roof.webp" width="1200" height="1600" alt="Cleaned extension roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Cleaned extension roof</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-roof-with-guttering-along-the-eaves.webp" width="1200" height="1600" alt="Cleaned roof and guttering" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-roof-with-guttering-along-the-eaves.webp" width="1200" height="1600" alt="Cleaned roof and guttering" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Cleaned roof and guttering</figcaption>
           </figure>
         </div>

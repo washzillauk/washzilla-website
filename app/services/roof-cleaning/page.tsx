@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import AreaLinks from "@/components/AreaLinks";
@@ -34,7 +35,7 @@ export default function RoofCleaningPage() {
     <>
       <JsonLd data={serviceSchema("roof-cleaning", "Roof Cleaning")} />
       <section className="relative overflow-hidden">
-        <img src="/media/washzilla-clean-dormer-roof.webp" width="1200" height="1600" fetchPriority="high" alt="Clean tiled dormer roof on a brick house" className="absolute inset-0 h-full w-full object-cover" />
+        <Image sizes="100vw" src="/media/washzilla-clean-dormer-roof.webp" width="1200" height="1600" fetchPriority="high" loading="eager" alt="Clean tiled dormer roof on a brick house" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
@@ -145,11 +146,11 @@ export default function RoofCleaningPage() {
         <h2 className="mt-2 text-4xl md:text-6xl">Moss off. Tiles back.</h2>
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-roof-tiles-with-moss-growth.webp" width="1200" height="1600" alt="Thick moss along the ridges of a tiled roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-roof-tiles-with-moss-growth.webp" width="1200" height="1600" alt="Thick moss along the ridges of a tiled roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Moss taking hold</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-tiled-roof-in-sunlight.webp" width="1200" height="1600" alt="Tiled roof clear of moss in sunlight" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-tiled-roof-in-sunlight.webp" width="1200" height="1600" alt="Tiled roof clear of moss in sunlight" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Cleared tiles</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
@@ -245,19 +246,19 @@ export default function RoofCleaningPage() {
             <div className="mt-4 space-y-4 text-muted-foreground">
               <div className="grid gap-4 sm:grid-cols-2">
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-tiled-roof-at-sunset.webp" width="1200" height="1600" alt="Clean tiled roof at sunset" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-tiled-roof-at-sunset.webp" width="1200" height="1600" alt="Clean tiled roof at sunset" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean roof at sunset</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-tiled-extension-roof.webp" width="1200" height="1600" alt="Clean tiled extension roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-tiled-extension-roof.webp" width="1200" height="1600" alt="Clean tiled extension roof" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Extension roof</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-roof-tiles-and-ridge.webp" width="1200" height="1600" alt="Clean roof tiles and ridge line" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-roof-tiles-and-ridge.webp" width="1200" height="1600" alt="Clean roof tiles and ridge line" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Tiles and ridge</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-porch-roof-with-moss-growth.webp" width="1200" height="1600" alt="Porch roof with moss growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-porch-roof-with-moss-growth.webp" width="1200" height="1600" alt="Porch roof with moss growth" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Porch roof with moss</figcaption>
           </figure>
               </div>

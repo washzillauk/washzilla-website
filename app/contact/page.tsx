@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
@@ -32,7 +33,7 @@ export default function ContactPage() {
     <>
       <JsonLd data={businessSchema} />
       <section className="relative overflow-hidden">
-        <img src="/media/gutter-cleaning-eaves.jpg" width="1280" height="896" fetchPriority="high" alt="Gloved hand clearing leaves and moss from a white gutter" className="absolute inset-0 h-full w-full object-cover" />
+        <Image sizes="100vw" src="/media/gutter-cleaning-eaves.jpg" width="1280" height="896" fetchPriority="high" loading="eager" alt="Gloved hand clearing leaves and moss from a white gutter" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24">
           <div>

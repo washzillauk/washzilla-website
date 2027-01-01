@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
@@ -30,7 +31,7 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"@id\":\"https://washzilla.co.uk/#localbusiness\",\"name\":\"Washzilla\",\"url\":\"https://washzilla.co.uk/\",\"image\":\"https://washzilla.co.uk/og-image.jpg\",\"description\":\"Washzilla provides pressure washing, patio cleaning, driveway cleaning, roof cleaning, gutter cleaning and commercial exterior cleaning.\",\"telephone\":\"+447745424130\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Hayling Close, Rubery\",\"addressLocality\":\"Birmingham\",\"postalCode\":\"B45 0HG\",\"addressCountry\":\"GB\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":52.400783,\"longitude\":-2.021999},\"hasMap\":\"https://share.google/Pv8kUGbLj3HsYZGTg\",\"sameAs\":[\"https://www.facebook.com/WashzillaUK\",\"https://www.instagram.com/washzilla_uk/\"],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Exterior cleaning services\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Pressure Washing\",\"url\":\"https://washzilla.co.uk/services/pressure-washing\",\"provider\":{\"@id\":\"https://washzilla.co.uk/#localbusiness\"}}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Patio Cleaning\",\"url\":\"https://washzilla.co.uk/services/patio-cleaning\",\"provider\":{\"@id\":\"https://washzilla.co.uk/#localbusiness\"}}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Driveway Cleaning\",\"url\":\"https://washzilla.co.uk/services/driveway-cleaning\",\"provider\":{\"@id\":\"https://washzilla.co.uk/#localbusiness\"}}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Roof Cleaning\",\"url\":\"https://washzilla.co.uk/services/roof-cleaning\",\"provider\":{\"@id\":\"https://washzilla.co.uk/#localbusiness\"}}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Gutter Cleaning\",\"url\":\"https://washzilla.co.uk/services/gutter-cleaning\",\"provider\":{\"@id\":\"https://washzilla.co.uk/#localbusiness\"}}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Commercial Exterior Cleaning\",\"url\":\"https://washzilla.co.uk/services/commercial-exterior-cleaning\",\"provider\":{\"@id\":\"https://washzilla.co.uk/#localbusiness\"}}}]}}" }} />
       <section className="relative overflow-hidden">
-        <img src="/media/resin-driveway-finish.jpg" width="1200" height="1600" fetchPriority="high" alt="A resin driveway cleaned by Washzilla" className="absolute inset-0 h-full w-full object-cover" />
+        <Image sizes="100vw" src="/media/resin-driveway-finish.jpg" width="1200" height="1600" fetchPriority="high" loading="eager" alt="A resin driveway cleaned by Washzilla" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:py-20 lg:grid-cols-[1.25fr_1fr]">
           <div>
@@ -161,8 +162,8 @@ export default function HomePage() {
           </div>
         </div>
         <div className="relative">
-          <img src="/media/washzilla-zilla-truck-outside-washzilla-premises.webp" width="1536" height="1024" alt="Zilla Truck outside Washzilla premises" loading="lazy" className="max-h-[560px] w-full border-4 border-accent object-cover shadow-block-blue" />
-          <img src="/media/washzilla-forged-by-pressure-sticker.png" width="472" height="293" alt="Forged by pressure, perfected by chemistry" className="absolute -left-6 -top-10 w-44 -rotate-6 drop-shadow-lg md:w-56" />
+          <Image sizes="(min-width: 1152px) 1152px, 100vw" src="/media/washzilla-zilla-truck-outside-washzilla-premises.webp" width="1536" height="1024" alt="Zilla Truck outside Washzilla premises" loading="lazy" className="max-h-[560px] w-full border-4 border-accent object-cover shadow-block-blue" />
+          <Image sizes="(min-width: 640px) 236px, 50vw" src="/media/washzilla-forged-by-pressure-sticker.png" width="472" height="293" alt="Forged by pressure, perfected by chemistry" className="absolute -left-6 -top-10 w-44 -rotate-6 drop-shadow-lg md:w-56" />
         </div>
       </section>
       <section className="mx-auto grid max-w-7xl grid-cols-2 gap-px bg-border px-4 py-0 md:grid-cols-4">
@@ -197,7 +198,7 @@ export default function HomePage() {
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           <Link className="group relative overflow-hidden border-2 border-border bg-card transition-all hover:-translate-y-1 hover:border-primary hover:shadow-block" href="/services/pressure-washing">
             <div className="aspect-[4/3] overflow-hidden">
-              <img src="/media/washzilla-clean-stone-terrace-beside-timber-decking.webp" alt="Pressure Washing" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-stone-terrace-beside-timber-decking.webp" alt="Pressure Washing" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </div>
             <div className="p-6">
               <p className="font-display text-accent">
@@ -217,7 +218,7 @@ export default function HomePage() {
           </Link>
           <Link className="group relative overflow-hidden border-2 border-border bg-card transition-all hover:-translate-y-1 hover:border-primary hover:shadow-block" href="/services/patio-cleaning">
             <div className="aspect-[4/3] overflow-hidden">
-              <img src="/media/washzilla-clean-garden-paving-and-steps.webp" alt="Patio Cleaning" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-garden-paving-and-steps.webp" alt="Patio Cleaning" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </div>
             <div className="p-6">
               <p className="font-display text-accent">
@@ -237,7 +238,7 @@ export default function HomePage() {
           </Link>
           <Link className="group relative overflow-hidden border-2 border-border bg-card transition-all hover:-translate-y-1 hover:border-primary hover:shadow-block" href="/services/driveway-cleaning">
             <div className="aspect-[4/3] overflow-hidden">
-              <img src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" alt="Driveway Cleaning" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" alt="Driveway Cleaning" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </div>
             <div className="p-6">
               <p className="font-display text-accent">
@@ -257,7 +258,7 @@ export default function HomePage() {
           </Link>
           <Link className="group relative overflow-hidden border-2 border-border bg-card transition-all hover:-translate-y-1 hover:border-primary hover:shadow-block" href="/services/roof-cleaning">
             <div className="aspect-[4/3] overflow-hidden">
-              <img src="/media/washzilla-clean-porch-roof-and-gutter-line.webp" alt="Roof Cleaning" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-porch-roof-and-gutter-line.webp" alt="Roof Cleaning" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </div>
             <div className="p-6">
               <p className="font-display text-accent">
@@ -277,7 +278,7 @@ export default function HomePage() {
           </Link>
           <Link className="group relative overflow-hidden border-2 border-border bg-card transition-all hover:-translate-y-1 hover:border-primary hover:shadow-block" href="/services/gutter-cleaning">
             <div className="aspect-[4/3] overflow-hidden">
-              <img src="/media/gutter-cleaning-eaves.jpg" alt="Gutter Cleaning" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/gutter-cleaning-eaves.jpg" alt="Gutter Cleaning" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </div>
             <div className="p-6">
               <p className="font-display text-accent">
@@ -297,7 +298,7 @@ export default function HomePage() {
           </Link>
           <Link className="group relative overflow-hidden border-2 border-border bg-card transition-all hover:-translate-y-1 hover:border-primary hover:shadow-block" href="/services/commercial-exterior-cleaning">
             <div className="aspect-[4/3] overflow-hidden">
-              <img src="/media/washzilla-commercial-shutter-after-graffiti-removal.webp" alt="Commercial Exterior Cleaning" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-commercial-shutter-after-graffiti-removal.webp" alt="Commercial Exterior Cleaning" loading="lazy" width="1280" height="896" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </div>
             <div className="p-6">
               <p className="font-display text-accent">
@@ -320,7 +321,7 @@ export default function HomePage() {
       <section className="bg-paper text-ink">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-24 lg:grid-cols-2">
           <div className="relative">
-            <img src="/media/washzilla-certified-finish.jpg" width="1200" height="1600" alt="The official Washzilla finish on a resin path" loading="lazy" className="max-h-[560px] w-full border-4 border-ink object-cover shadow-block" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-certified-finish.jpg" width="1200" height="1600" alt="The official Washzilla finish on a resin path" loading="lazy" className="max-h-[560px] w-full border-4 border-ink object-cover shadow-block" />
             <span className="absolute -bottom-6 -right-4 rotate-3 bg-primary px-5 py-2 font-display text-2xl uppercase text-primary-foreground">Real results</span>
           </div>
           <div>
@@ -420,7 +421,7 @@ export default function HomePage() {
           <div className="mt-12 grid gap-8 md:grid-cols-2">
             <div className="border-2 border-border bg-background">
               <Link aria-label="View Turbo Nozzle on Big Concrete Slabs" className="block bg-ink" href="/case-studies#washzilla_01_2154753355257967">
-                <img src="/media/washzilla_01_2154753355257967.jpg" width="720" height="1280" alt="Turbo Nozzle on Big Concrete Slabs" loading="lazy" className="aspect-[16/10] w-full object-contain" />
+                <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla_01_2154753355257967.jpg" width="720" height="1280" alt="Turbo Nozzle on Big Concrete Slabs" loading="lazy" className="aspect-[16/10] w-full object-contain" />
               </Link>
               <div className="p-6">
                 <p className="font-display uppercase text-accent">Patio Cleaning</p>
@@ -437,7 +438,7 @@ export default function HomePage() {
             </div>
             <div className="border-2 border-border bg-background">
               <Link aria-label="View The Rinse Down" className="block bg-ink" href="/case-studies#washzilla_02_1901933310501523">
-                <img src="/media/washzilla_02_1901933310501523.jpg" width="720" height="1280" alt="The Rinse Down" loading="lazy" className="aspect-[16/10] w-full object-contain" />
+                <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla_02_1901933310501523.jpg" width="720" height="1280" alt="The Rinse Down" loading="lazy" className="aspect-[16/10] w-full object-contain" />
               </Link>
               <div className="p-6">
                 <p className="font-display uppercase text-accent">Pressure Washing</p>
@@ -469,19 +470,19 @@ export default function HomePage() {
           </div>
           <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3">
             <Link className="group overflow-hidden border-2 border-border hover:border-primary" href="/gallery">
-              <img src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" width="1200" height="1600" alt="Freshly cleaned block paving driveway" loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" width="1200" height="1600" alt="Freshly cleaned block paving driveway" loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </Link>
             <Link className="group overflow-hidden border-2 border-border hover:border-primary" href="/gallery">
-              <img src="/media/washzilla-clean-porch-roof-and-gutter-line.webp" width="1200" height="1600" alt="Clean porch roof and gutter line" loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-porch-roof-and-gutter-line.webp" width="1200" height="1600" alt="Clean porch roof and gutter line" loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </Link>
             <Link className="group overflow-hidden border-2 border-border hover:border-primary" href="/gallery">
-              <img src="/media/washzilla-clean-garden-paving-and-steps.webp" width="1200" height="1600" alt="Clean garden paving and steps" loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-garden-paving-and-steps.webp" width="1200" height="1600" alt="Clean garden paving and steps" loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </Link>
             <Link className="group overflow-hidden border-2 border-border hover:border-primary" href="/gallery">
-              <img src="/media/washzilla-clean-stone-terrace-beside-timber-decking.webp" width="720" height="1280" alt="Clean stone terrace beside timber decking" loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-stone-terrace-beside-timber-decking.webp" width="720" height="1280" alt="Clean stone terrace beside timber decking" loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </Link>
             <Link className="group overflow-hidden border-2 border-border hover:border-primary" href="/gallery">
-              <img src="/media/sandstone-patio-finish.jpg" width="1200" height="1600" alt="Sandstone patio finish" loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/sandstone-patio-finish.jpg" width="1200" height="1600" alt="Sandstone patio finish" loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             </Link>
           </div>
         </div>

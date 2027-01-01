@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { Anton, Barlow } from "next/font/google";
 import Footer from "@/components/Footer";
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Footer />
         <MobileBar />
         <Interactions />
+        <Analytics />
       </body>
     </html>
   );

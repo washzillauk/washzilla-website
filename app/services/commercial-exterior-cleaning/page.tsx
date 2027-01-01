@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
@@ -32,7 +33,7 @@ export default function CommercialExteriorCleaningPage() {
     <>
       <JsonLd data={serviceSchema("commercial-exterior-cleaning", "Commercial Exterior Cleaning")} />
       <section className="relative overflow-hidden">
-        <img src="/media/washzilla-commercial-shutter-after-graffiti-removal.webp" width="1200" height="1600" fetchPriority="high" alt="Commercial shutter after graffiti removal" className="absolute inset-0 h-full w-full object-cover" />
+        <Image sizes="100vw" src="/media/washzilla-commercial-shutter-after-graffiti-removal.webp" width="1200" height="1600" fetchPriority="high" loading="eager" alt="Commercial shutter after graffiti removal" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
@@ -282,19 +283,19 @@ export default function CommercialExteriorCleaningPage() {
         </div>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-commercial-entrance-during-graffiti-removal.webp" width="1200" height="1600" alt="Commercial entrance during graffiti removal" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-commercial-entrance-during-graffiti-removal.webp" width="1200" height="1600" alt="Commercial entrance during graffiti removal" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Commercial entrance during graffiti removal</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-graffiti-on-commercial-shutters.webp" width="1200" height="1600" alt="Graffiti on commercial shutters" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-graffiti-on-commercial-shutters.webp" width="1200" height="1600" alt="Graffiti on commercial shutters" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Graffiti on commercial shutters</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-commercial-shutter-after-graffiti-removal.webp" width="1200" height="1600" alt="Commercial shutter after graffiti removal" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-commercial-shutter-after-graffiti-removal.webp" width="1200" height="1600" alt="Commercial shutter after graffiti removal" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Commercial shutter after graffiti removal</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-marked-commercial-entrance.webp" width="1200" height="1600" alt="Marked commercial entrance" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-marked-commercial-entrance.webp" width="1200" height="1600" alt="Marked commercial entrance" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Marked commercial entrance</figcaption>
           </figure>
         </div>

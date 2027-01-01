@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -61,7 +62,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b-4 border-accent bg-ink">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3">
         <Link href="/" aria-current={pathname === "/" ? "page" : undefined}>
-          <img src="/media/washzilla-logo.png" alt="Washzilla Exterior Pressure Washing" width="600" height="200" className="h-12 w-auto md:h-14" />
+          <Image src="/media/washzilla-logo.png" alt="Washzilla Exterior Pressure Washing" width="180" height="60" className="h-12 w-auto md:h-14" />
         </Link>
         <nav className="hidden items-center gap-3 whitespace-nowrap lg:flex xl:gap-6">
           {navLinks.map((link) =>

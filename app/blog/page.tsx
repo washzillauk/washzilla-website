@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { posts } from "@/lib/posts";
@@ -20,7 +21,7 @@ export default function BlogPage() {
       <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map((post) => (
           <Link key={post.slug} href={`/blog/${post.slug}`} className="block border-2 border-border bg-card hover:border-accent">
-            <img src={post.image} alt={post.alt} width="1200" height="1600" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src={post.image} alt={post.alt} width="1200" height="1600" loading="lazy" className="aspect-[4/3] w-full object-cover" />
             <div className="p-6">
               <p className="mb-2 font-display text-lg uppercase tracking-widest text-accent">{post.category}</p>
               <h2 className="text-2xl">{post.title}</h2>

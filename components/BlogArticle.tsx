@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import JsonLd from "@/components/JsonLd";
@@ -58,7 +59,7 @@ function BlockView({ b }: { b: Block }) {
     case "img":
       return (
         <figure className="border-2 border-border bg-card">
-          <img src={`/media/${b.src}`} alt={b.alt} width="1200" height="1600" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src={`/media/${b.src}`} alt={b.alt} width="1200" height="1600" loading="lazy" className="aspect-[4/3] w-full object-cover" />
           <figcaption className="p-4 text-muted-foreground">{b.cap}</figcaption>
         </figure>
       );
@@ -100,7 +101,7 @@ export default function BlogArticle({ post }: { post: Post }) {
             <strong>Quick answer:</strong> {inline(post.quick)}
           </p>
           <p className="text-base text-muted-foreground">By Josh, owner of Washzilla, Rubery · {nice} · Sources are linked in the text.</p>
-          <img src={heroSrc} alt={post.heroAlt} width="1200" height="1600" fetchPriority="high" className="aspect-[16/9] w-full border-2 border-border object-cover" />
+          <Image sizes="(min-width: 896px) 896px, 100vw" src={heroSrc} alt={post.heroAlt} width="1200" height="1600" fetchPriority="high" loading="eager" className="aspect-[16/9] w-full border-2 border-border object-cover" />
           <nav aria-label="Contents" className="border-2 border-border p-6">
             <p className="font-display text-xl uppercase">In this post</p>
             <ul className="mt-3 grid gap-2 sm:grid-cols-2">

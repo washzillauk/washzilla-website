@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
@@ -32,7 +33,7 @@ export default function ServicesPage() {
     <>
       <JsonLd data={businessSchema} />
       <section className="relative overflow-hidden">
-        <img src="/media/washzilla-clean-garden-paving-and-steps.webp" width="1200" height="1600" fetchPriority="high" alt="Clean garden paving and steps" className="absolute inset-0 h-full w-full object-cover" />
+        <Image sizes="100vw" src="/media/washzilla-clean-garden-paving-and-steps.webp" width="1200" height="1600" fetchPriority="high" loading="eager" alt="Clean garden paving and steps" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24">
           <div>
@@ -144,7 +145,7 @@ export default function ServicesPage() {
           <h2 className="mt-2 text-4xl md:text-6xl">Choose your clean</h2>
         </div>
         <div className="grid items-center gap-10 lg:grid-cols-2">
-          <img src="/media/washzilla-clean-stone-terrace-beside-timber-decking.webp" width="720" height="1280" alt="Clean stone terrace beside timber decking" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
+          <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-stone-terrace-beside-timber-decking.webp" width="720" height="1280" alt="Clean stone terrace beside timber decking" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
           <div>
             <p className="font-display text-6xl text-outline">
               0
@@ -170,7 +171,7 @@ export default function ServicesPage() {
           </div>
         </div>
         <div className={"grid items-center gap-10 lg:grid-cols-2 lg:[&>*:first-child]:order-2"}>
-          <img src="/media/washzilla-clean-garden-paving-and-steps.webp" width="1200" height="1600" alt="Clean garden paving and steps" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
+          <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-garden-paving-and-steps.webp" width="1200" height="1600" alt="Clean garden paving and steps" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
           <div>
             <p className="font-display text-6xl text-outline">
               0
@@ -196,7 +197,7 @@ export default function ServicesPage() {
           </div>
         </div>
         <div className="grid items-center gap-10 lg:grid-cols-2">
-          <img src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" width="1200" height="1600" alt="Freshly cleaned block paving driveway" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
+          <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" width="1200" height="1600" alt="Freshly cleaned block paving driveway" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
           <div>
             <p className="font-display text-6xl text-outline">
               0
@@ -222,7 +223,7 @@ export default function ServicesPage() {
           </div>
         </div>
         <div className={"grid items-center gap-10 lg:grid-cols-2 lg:[&>*:first-child]:order-2"}>
-          <img src="/media/washzilla-clean-porch-roof-and-gutter-line.webp" width="1200" height="1600" alt="Clean porch roof and gutter line" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
+          <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-porch-roof-and-gutter-line.webp" width="1200" height="1600" alt="Clean porch roof and gutter line" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
           <div>
             <p className="font-display text-6xl text-outline">
               0
@@ -248,7 +249,7 @@ export default function ServicesPage() {
           </div>
         </div>
         <div className="grid items-center gap-10 lg:grid-cols-2">
-          <img src="/media/gutter-cleaning-eaves.jpg" width="1280" height="896" alt="Clearing leaves and moss from a blocked gutter" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
+          <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/gutter-cleaning-eaves.jpg" width="1280" height="896" alt="Clearing leaves and moss from a blocked gutter" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
           <div>
             <p className="font-display text-6xl text-outline">
               0
@@ -274,7 +275,7 @@ export default function ServicesPage() {
           </div>
         </div>
         <div className={"grid items-center gap-10 lg:grid-cols-2 lg:[&>*:first-child]:order-2"}>
-          <img src="/media/washzilla-commercial-shutter-after-graffiti-removal.webp" width="1200" height="1600" alt="Commercial shutter after graffiti removal" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
+          <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-commercial-shutter-after-graffiti-removal.webp" width="1200" height="1600" alt="Commercial shutter after graffiti removal" loading="lazy" className="aspect-[4/3] w-full border-4 border-primary object-cover shadow-block" />
           <div>
             <p className="font-display text-6xl text-outline">
               0

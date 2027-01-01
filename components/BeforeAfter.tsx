@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 
 // Drag (or use the arrow keys) to move the divider: "before" shows left of it, "after" right of it.
@@ -13,9 +14,9 @@ export default function BeforeAfter({ title, before, after, labels, beforeFit, a
   const [at, setAt] = useState(50);
   return (
     <div className="relative aspect-[3/4] select-none overflow-hidden border-2 border-border focus-within:border-primary">
-      <img src={`/media/${after}`} alt={`${title}: ${labels[1].toLowerCase()}`} width="1200" height="1600" loading="lazy" className={img} style={{ transform: afterFit }} />
+      <Image sizes="(min-width: 768px) 50vw, 100vw" src={`/media/${after}`} alt={`${title}: ${labels[1].toLowerCase()}`} width="1200" height="1600" loading="lazy" className={img} style={{ transform: afterFit }} />
       <div className="absolute inset-0 overflow-hidden" style={{ clipPath: `inset(0 ${100 - at}% 0 0)` }}>
-        <img src={`/media/${before}`} alt={`${title}: ${labels[0].toLowerCase()}`} width="1200" height="1600" loading="lazy" className={img} style={{ transform: beforeFit }} />
+        <Image sizes="(min-width: 768px) 50vw, 100vw" src={`/media/${before}`} alt={`${title}: ${labels[0].toLowerCase()}`} width="1200" height="1600" loading="lazy" className={img} style={{ transform: beforeFit }} />
       </div>
       <span className={`${tag} left-2`}>{labels[0]}</span>
       <span className={`${tag} right-2`}>{labels[1]}</span>

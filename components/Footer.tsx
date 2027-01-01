@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Footer() {
@@ -5,7 +6,7 @@ export default function Footer() {
     <footer className="border-t-4 border-primary bg-ink pb-20 lg:pb-0">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 md:grid-cols-4">
         <div>
-          <img src="/media/washzilla-logo.png" alt="Washzilla Exterior Pressure Washing" width="600" height="200" className="h-12 w-auto md:h-14" />
+          <Image src="/media/washzilla-logo.png" alt="Washzilla Exterior Pressure Washing" width="180" height="60" className="h-12 w-auto md:h-14" />
           <p className="mt-4 text-muted-foreground">Bold, no-nonsense exterior cleaning for homes and businesses. We don't do average — we do Washzilla clean.</p>
         </div>
         <div>

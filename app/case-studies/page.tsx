@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
@@ -32,7 +33,7 @@ export default function CaseStudiesPage() {
     <>
       <JsonLd data={businessSchema} />
       <section className="relative overflow-hidden">
-        <img src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" width="1200" height="1600" fetchPriority="high" alt="Freshly cleaned block paving driveway" className="absolute inset-0 h-full w-full object-cover" />
+        <Image sizes="100vw" src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" width="1200" height="1600" fetchPriority="high" loading="eager" alt="Freshly cleaned block paving driveway" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>

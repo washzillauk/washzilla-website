@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
@@ -32,7 +33,7 @@ export default function DrivewayCleaningPage() {
     <>
       <JsonLd data={serviceSchema("driveway-cleaning", "Driveway Cleaning")} />
       <section className="relative overflow-hidden">
-        <img src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" width="1200" height="1600" fetchPriority="high" alt="Freshly cleaned block paving driveway" className="absolute inset-0 h-full w-full object-cover" />
+        <Image sizes="100vw" src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" width="1200" height="1600" fetchPriority="high" loading="eager" alt="Freshly cleaned block paving driveway" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
@@ -253,7 +254,7 @@ export default function DrivewayCleaningPage() {
           <h2 className="mt-2 text-4xl md:text-6xl">How we attack it</h2>
         </div>
         <button className={"items-center justify-center gap-2 whitespace-nowrap text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground relative mt-10 block h-auto w-full overflow-hidden rounded-none border-2 border-primary p-0"} aria-label="Enlarge The 7-step Washzilla driveway cleaning system">
-          <img src="/media/washzilla-driveway-seven-steps.webp" width="1536" height="1024" alt="The 7-step Washzilla driveway cleaning system" loading="lazy" className="h-auto w-full" />
+          <Image sizes="(min-width: 1152px) 1152px, 100vw" src="/media/washzilla-driveway-seven-steps.webp" width="1536" height="1024" alt="The 7-step Washzilla driveway cleaning system" loading="lazy" className="h-auto w-full" />
           <span className="absolute right-3 top-3 bg-background p-2 text-primary">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-expand" aria-hidden="true">
               <path d="m15 15 6 6" />
@@ -274,7 +275,7 @@ export default function DrivewayCleaningPage() {
               <path d="m6 6 12 12" />
             </svg>
           </button>
-          <img src="/media/washzilla-driveway-seven-steps.webp" width="1536" height="1024" alt="The 7-step Washzilla driveway cleaning system" className="mx-auto mt-12 w-full min-w-[1100px] max-w-7xl" />
+          <Image sizes="(min-width: 1152px) 1152px, 100vw" src="/media/washzilla-driveway-seven-steps.webp" width="1536" height="1024" alt="The 7-step Washzilla driveway cleaning system" className="mx-auto mt-12 w-full min-w-[1100px] max-w-7xl" />
         </dialog>
         <div className="mt-14 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
           <div className="relative border-2 border-border bg-card p-8">
@@ -321,39 +322,39 @@ export default function DrivewayCleaningPage() {
         </div>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-driveway-cleaning-on-site.webp" width="1200" height="1600" alt="Driveway cleaning on site" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-driveway-cleaning-on-site.webp" width="1200" height="1600" alt="Driveway cleaning on site" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Driveway cleaning on site</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-block-paving-driveway-before-cleaning.webp" width="1200" height="1600" alt="Block paving driveway before cleaning" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-block-paving-driveway-before-cleaning.webp" width="1200" height="1600" alt="Block paving driveway before cleaning" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Block paving driveway before cleaning</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" width="1200" height="1600" alt="Freshly cleaned block paving driveway" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-freshly-cleaned-block-paving-driveway.webp" width="1200" height="1600" alt="Freshly cleaned block paving driveway" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Freshly cleaned block paving driveway</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-clean-driveway-outside-a-brick-home.webp" width="1200" height="1600" alt="Clean driveway outside a brick home" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-clean-driveway-outside-a-brick-home.webp" width="1200" height="1600" alt="Clean driveway outside a brick home" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Clean driveway outside a brick home</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-block-paving-with-weeds-in-the-joints.webp" width="1200" height="1600" alt="Block paving with weeds in the joints" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-block-paving-with-weeds-in-the-joints.webp" width="1200" height="1600" alt="Block paving with weeds in the joints" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Block paving with weeds in the joints</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-overgrown-paving-beside-a-home.webp" width="1200" height="1600" alt="Overgrown paving beside a home" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-overgrown-paving-beside-a-home.webp" width="1200" height="1600" alt="Overgrown paving beside a home" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Overgrown paving beside a home</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-residential-driveway-and-front-garden.webp" width="1200" height="1600" alt="Residential driveway and front garden" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-residential-driveway-and-front-garden.webp" width="1200" height="1600" alt="Residential driveway and front garden" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Residential driveway and front garden</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-bungalow-driveway.webp" width="1200" height="1600" alt="Bungalow driveway" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-bungalow-driveway.webp" width="1200" height="1600" alt="Bungalow driveway" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Bungalow driveway</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <img src="/media/washzilla-driveway-cleaning-in-progress.webp" width="1200" height="1600" alt="Driveway cleaning in progress" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-driveway-cleaning-in-progress.webp" width="1200" height="1600" alt="Driveway cleaning in progress" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Driveway cleaning in progress</figcaption>
           </figure>
         </div>

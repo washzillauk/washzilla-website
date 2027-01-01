@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -79,7 +80,7 @@ function Section({ id, heading, children }: { id: string; heading: string; child
 function Photo({ src, alt, caption }: { src: string; alt: string; caption: string }) {
   return (
     <figure className="border-2 border-border bg-card">
-      <img src={`/media/${src}`} alt={alt} width="1200" height="1600" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+      <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src={`/media/${src}`} alt={alt} width="1200" height="1600" loading="lazy" className="aspect-[4/3] w-full object-cover" />
       <figcaption className="p-4 text-muted-foreground">{caption}</figcaption>
     </figure>
   );
@@ -118,7 +119,7 @@ export default function RoofCleaningCostPost() {
             <strong>Quick answer:</strong> with Washzilla, a small or typical house roof clean costs £700 to £900, a medium house £900 to £1,200 and a large house £1,200 to £1,800. There is no deposit, and you pay when the job is done.
           </p>
           <p className="text-base text-muted-foreground">By Josh, owner of Washzilla, Rubery · 17 December 2026 · Our prices, plus published UK guide figures linked below.</p>
-          <img src={hero} alt="Cleaned tiled roof with guttering along the eaves" width="1200" height="1600" fetchPriority="high" className="aspect-[16/9] w-full border-2 border-border object-cover" />
+          <Image sizes="(min-width: 896px) 896px, 100vw" src={hero} alt="Cleaned tiled roof with guttering along the eaves" width="1200" height="1600" fetchPriority="high" loading="eager" className="aspect-[16/9] w-full border-2 border-border object-cover" />
           <nav aria-label="Contents" className="border-2 border-border p-6">
             <p className="font-display text-xl uppercase">In this post</p>
             <ul className="mt-3 grid gap-2 sm:grid-cols-2">

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
 import RoofExtras from "@/components/RoofExtras";
@@ -79,7 +80,7 @@ function Section({ block }: { block: Block }) {
       <div className={`mt-8 grid gap-6 sm:grid-cols-2 ${block.imgs.length > 2 ? "lg:grid-cols-3" : ""}`}>
         {block.imgs.map(([file, caption]) => (
           <figure key={file} className={`overflow-hidden border-2 ${tone.box}`}>
-            <img src={`/media/${file}`} alt={caption} width="1200" height="1600" loading="lazy" className="aspect-[4/5] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src={`/media/${file}`} alt={caption} width="1200" height="1600" loading="lazy" className="aspect-[4/5] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">{caption}</figcaption>
           </figure>
         ))}
@@ -137,7 +138,7 @@ export default function AreaPage({ area }: { area: Area }) {
       </div>
     </>
   );
-  const image = <img src={`/media/${area.hero[0]}`} alt={area.hero[1]} width="1200" height="1600" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" />;
+  const image = <Image sizes="100vw" src={`/media/${area.hero[0]}`} alt={area.hero[1]} width="1200" height="1600" fetchPriority="high" loading="eager" className="absolute inset-0 h-full w-full object-cover" />;
 
   return (
     <>

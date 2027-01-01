@@ -25,6 +25,8 @@ const nextConfig: NextConfig = {
       { source: "/pages/driveway-cleaning", destination: "/services/driveway-cleaning", permanent: true },
     ];
   },
+  // Keep resized photos for 31 days so they are not rebuilt often.
+  images: { minimumCacheTTL: 2678400 },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
