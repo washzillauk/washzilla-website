@@ -13,7 +13,8 @@ const first: PostSummary = {
   alt: "Cleaned tiled roof with guttering along the eaves",
 };
 
+// Newest first.
 export const posts: PostSummary[] = [
   first,
   ...blogPosts.map((p) => ({ slug: p.slug, title: p.title, excerpt: p.excerpt, date: p.date, category: p.category, image: `/media/${p.hero}`, alt: p.heroAlt })),
-];
+].sort((a, b) => b.date.localeCompare(a.date));

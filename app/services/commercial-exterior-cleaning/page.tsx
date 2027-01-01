@@ -389,7 +389,7 @@ export default function CommercialExteriorCleaningPage() {
           ))}
         </ul>
       </section>
-      <Guides slugs={["graffiti-removal-guide","car-park-cleaning","commercial-gutter-cleaning"]} />
+      <Guides slugs={["commercial-exterior-cleaning-plan-2027","chewing-gum-removal-for-businesses","graffiti-removal-guide","car-park-cleaning","commercial-gutter-cleaning"]} />
       <section className="mx-auto max-w-7xl px-4 pb-24">
         <h2 className="text-4xl">Other services</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">

@@ -351,7 +351,7 @@ export default function RoofCleaningPage() {
         </div>
       </section>
       <AreaLinks service="roof-cleaning" />
-      <Guides slugs={["how-to-remove-moss-from-a-roof","how-often-should-you-clean-your-roof","how-to-clean-a-conservatory-roof","how-to-clean-solar-panels"]} />
+      <Guides slugs={["lichen-and-black-stains-on-roof-tiles","how-to-remove-moss-from-a-roof","how-often-should-you-clean-your-roof","how-to-clean-a-conservatory-roof","how-to-clean-solar-panels"]} />
       <section className="mx-auto max-w-7xl px-4 pb-24">
         <h2 className="text-4xl">Other services</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
