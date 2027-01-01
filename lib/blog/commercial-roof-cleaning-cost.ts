@@ -8,8 +8,8 @@ const hse = "https://www.hse.gov.uk/work-at-height/introduction.htm";
 export const post: Post = {
   slug: "commercial-roof-cleaning-cost",
   title: "Commercial roof cleaning cost: how it is priced",
-  metaTitle: "Commercial Roof Cleaning Cost UK: How It's Priced | Washzilla",
-  description: "Commercial roof cleaning cost: why there is no standard price, what drives the quote (area, access, roof type), and what to ask before you sign off a contractor.",
+  metaTitle: "Commercial Roof Cleaning Cost UK: How It Is Priced",
+  description: "Commercial roof cleaning cost: why there is no standard price, what drives a quote (area, access, roof type) and what to ask before you sign off a contractor.",
   excerpt: "There is no standard price for a warehouse roof. Here is what actually moves the quote.",
   date: "2026-12-17",
   category: "Commercial",

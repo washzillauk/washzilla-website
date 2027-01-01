@@ -37,8 +37,9 @@ export default function DrivewayCleaningPage() {
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
+            <p className="mb-3"><Link href="/services" className="text-sm underline">All services</Link></p>
             <p className="mb-4 inline-block bg-accent px-3 py-1 font-display text-lg uppercase text-accent-foreground">Driveway Cleaning</p>
-            <h1 className="max-w-4xl text-5xl md:text-7xl lg:text-8xl">First impressions start at the kerb.</h1>
+            <h1 className="max-w-4xl text-5xl md:text-6xl lg:text-7xl">Driveway cleaning Birmingham: first impressions start at the kerb.</h1>
             <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Block paving, tarmac, resin and concrete driveways — weeds gone, colour back.</p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link className="inline-flex items-center justify-center gap-2 px-6 py-3 font-display text-xl uppercase tracking-wide transition-transform hover:-translate-y-0.5 bg-accent text-accent-foreground shadow-block-blue" href="/contact">Get a free quote</Link>

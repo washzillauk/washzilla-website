@@ -83,7 +83,7 @@ export default function BlogArticle({ post }: { post: Post }) {
     description: post.description,
     image: `${site.url}${post.heroIsPhoto ? heroSrc : "/og-image.jpg"}`,
     datePublished: post.date,
-    author: { "@type": "Person", name: "Josh", jobTitle: "Owner, Washzilla" },
+    author: { "@type": "Person", name: "Josh", jobTitle: "Owner, Washzilla", url: `${site.url}/about` },
     publisher: business,
     mainEntityOfPage: url,
   };

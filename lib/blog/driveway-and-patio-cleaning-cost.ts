@@ -8,7 +8,7 @@ export const post: Post = {
   slug: "driveway-and-patio-cleaning-cost",
   title: "Driveway and patio cleaning cost: what is a fair price?",
   metaTitle: "Driveway & Patio Cleaning Cost UK 2026 | Washzilla",
-  description: "Driveway and patio cleaning cost in 2026: typical UK prices per m2, what sealing and re-sanding add, and how to get a fair fixed quote.",
+  description: "Driveway and patio cleaning cost in 2026: typical UK prices per m2, what sealing and re-sanding add, and how to get a fair fixed quote in Birmingham.",
   excerpt: "Per-metre prices, typical totals, and what re-sanding and sealing add to a driveway or patio clean.",
   date: "2026-12-17",
   category: "Driveways and patios",

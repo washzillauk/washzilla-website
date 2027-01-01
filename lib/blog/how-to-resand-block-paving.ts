@@ -9,7 +9,7 @@ const pure = "https://puresealservices.co.uk/how-to-clean-block-paving-and-re-sa
 export const post: Post = {
   slug: "how-to-resand-block-paving",
   title: "How to re-sand block paving (and which sand to use)",
-  metaTitle: "How to Re-Sand Block Paving: Kiln-Dried or Polymeric? | Washzilla",
+  metaTitle: "How to Re-Sand Block Paving: Kiln-Dried or Polymeric?",
   description: "How to re-sand block paving after cleaning: when to do it, kiln-dried sand versus polymeric sand, and common mistakes. Advice from Birmingham cleaners.",
   excerpt: "Why the sand matters, kiln-dried versus polymeric, and how to get the joints properly full.",
   date: "2026-12-17",

@@ -19,6 +19,10 @@ const nextConfig: NextConfig = {
       { source: "/pages/property-management-cleaning", destination: commercial, permanent: true },
       { source: "/blogs/news/professional-exterior-cleaning-for-care-homes-safe-low-disruption-solutions", destination: commercial, permanent: true },
       { source: "/blogs/news/professional-playground-cleaning-for-schools-safe-hygienic-outdoor-spaces", destination: commercial, permanent: true },
+      // Any other old blog post goes to the blog.
+      { source: "/blogs/news/:slug*", destination: "/blog", permanent: true },
+      // The vercel.app copy sends visitors to the real domain (Google's verification file stays).
+      { source: "/:path((?!google672f6a8f8ddb9069).*)", has: [{ type: "host", value: "washzilla-website.vercel.app" }], destination: "https://washzilla.co.uk/:path", permanent: true },
       { source: "/pages/about-us", destination: "/about", permanent: true },
       { source: "/pages/the-washzilla-philosophy", destination: "/about", permanent: true },
       { source: "/pages/faqs", destination: "/about", permanent: true },

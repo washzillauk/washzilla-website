@@ -10,8 +10,8 @@ const which = "https://www.which.co.uk/news/article/best-way-to-clean-your-gutte
 export const post: Post = {
   slug: "gutter-cleaning-cost",
   title: "Gutter cleaning cost: what should you pay in 2026?",
-  metaTitle: "Gutter Cleaning Cost UK 2026: Price by House Type | Washzilla",
-  description: "Gutter cleaning cost in the UK for 2026: typical prices by house type, what changes the price, and how to get a fixed quote in Birmingham.",
+  metaTitle: "Gutter Cleaning Cost UK: Price by House Type | Washzilla",
+  description: "Gutter cleaning cost in the UK for 2026: typical prices by house type, what changes the price, and how to get a fixed price quote in Birmingham.",
   excerpt: "Typical UK prices by house type, what pushes them up, and how to get a fixed quote.",
   date: "2026-12-17",
   category: "Gutter cleaning",

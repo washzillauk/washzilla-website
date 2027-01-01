@@ -1,16 +1,22 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "@/components/JsonLd";
+import { businessSchema } from "@/lib/schema";
 import { posts } from "@/lib/posts";
 
 export const metadata: Metadata = {
-  title: { absolute: "Exterior Cleaning Blog | Washzilla" },
-  description: "Exterior cleaning advice from Washzilla in Birmingham and the West Midlands.",
+  title: { absolute: "Exterior Cleaning Advice and Price Guides | Washzilla" },
+  description: "Exterior cleaning advice from Washzilla in Birmingham and the West Midlands: real prices, guides for roofs, gutters and driveways, and what to avoid.",
   alternates: { canonical: "https://washzilla.co.uk/blog" },
+  openGraph: { type: "website", url: "https://washzilla.co.uk/blog", title: "Exterior Cleaning Advice and Price Guides | Washzilla", description: "Exterior cleaning advice from Washzilla in Birmingham and the West Midlands: real prices, guides for roofs, gutters and driveways, and what to avoid.", images: ["/og-image.jpg"] },
+  twitter: { card: "summary_large_image", title: "Exterior Cleaning Advice and Price Guides | Washzilla", description: "Exterior cleaning advice from Washzilla in Birmingham and the West Midlands: real prices, guides for roofs, gutters and driveways, and what to avoid.", images: ["/og-image.jpg"] },
 };
 
 export default function BlogPage() {
   return (
+    <>
+    <JsonLd data={businessSchema} />
     <section className="mx-auto max-w-7xl px-4 py-24">
       <p className="mb-4 inline-block bg-accent px-3 py-1 font-display text-lg uppercase text-accent-foreground">Blogs</p>
       <h1 className="max-w-4xl text-5xl md:text-7xl">
@@ -35,5 +41,6 @@ export default function BlogPage() {
         <Link className="border-2 border-foreground px-6 py-3 font-display text-xl uppercase" href="/case-studies">Case studies</Link>
       </div>
     </section>
+    </>
   );
 }

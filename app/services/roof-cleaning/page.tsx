@@ -39,6 +39,7 @@ export default function RoofCleaningPage() {
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
+            <p className="mb-3"><Link href="/services" className="text-sm underline">All services</Link></p>
             <p className="mb-4 inline-block bg-accent px-3 py-1 font-display text-lg uppercase text-accent-foreground">Kill the moss. Save the roof.</p>
             <h1 className="max-w-4xl text-5xl md:text-7xl lg:text-8xl">Roof cleaning in Birmingham</h1>
             <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Moss scraped off by hand, then a soft wash and biocide. A typical house is £700 to £900, with no deposit. Based in Rubery, cleaning roofs across Birmingham and the West Midlands.</p>

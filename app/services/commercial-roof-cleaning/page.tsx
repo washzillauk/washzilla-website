@@ -8,7 +8,7 @@ import { serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   "title": {
-    "absolute": "Commercial Roof Cleaning Birmingham | Washzilla"
+    "absolute": "Commercial Roof Cleaning Birmingham | Free Site Visit"
   },
   "description": "Commercial and industrial roof cleaning in Birmingham: moss removal, low-pressure cleaning and biocide treatment. Site visit and free quote.",
   "alternates": {
@@ -42,6 +42,7 @@ export default function CommercialRoofCleaningPage() {
         <div className="absolute inset-0 bg-hero-fade" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-24 grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
           <div>
+            <p className="mb-3"><Link href="/services" className="text-sm underline">All services</Link></p>
             <p className="mb-4 inline-block bg-accent px-3 py-1 font-display text-lg uppercase text-accent-foreground">Big roofs. Gentle methods.</p>
             <h1 className="max-w-4xl text-5xl md:text-7xl lg:text-8xl">Commercial roof cleaning in Birmingham</h1>
             <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Moss, lichen and algae removed from commercial and industrial roofs, across Birmingham and the West Midlands.</p>

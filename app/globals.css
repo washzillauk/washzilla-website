@@ -119,3 +119,8 @@
   -webkit-text-stroke: 2px var(--primary);
   color: transparent;
 }
+
+/* White text on pink needs 4.5:1 contrast: a slightly deeper pink behind it only. */
+.bg-accent.text-accent-foreground {
+  background-color: #d4148a;
+}

@@ -26,7 +26,7 @@ const schema = {
   description,
   image: `${site.url}${hero}`,
   datePublished: "2026-12-17",
-  author: { "@type": "Person", name: "Josh", jobTitle: "Owner, Washzilla" },
+  author: { "@type": "Person", name: "Josh", jobTitle: "Owner, Washzilla", url: "https://washzilla.co.uk/about" },
   publisher: business,
   mainEntityOfPage: url,
 };

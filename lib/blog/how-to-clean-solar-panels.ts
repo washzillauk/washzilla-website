@@ -9,8 +9,8 @@ const hse = "https://www.hse.gov.uk/work-at-height/introduction.htm";
 export const post: Post = {
   slug: "how-to-clean-solar-panels",
   title: "How to clean solar panels (and whether you need to)",
-  metaTitle: "How to Clean Solar Panels: UK Guide | Washzilla",
-  description: "How to clean solar panels in the UK: whether you need to, how often, safe methods, warranty checks and why roof access is the real risk.",
+  metaTitle: "How to Clean Solar Panels Safely: UK Guide | Washzilla",
+  description: "How to clean solar panels in the UK: whether you need to, how often, safe methods, warranty checks and why roof access is the real risk to you.",
   excerpt: "UK rain does a lot of the work. Here is when to step in, and how to do it without voiding anything.",
   date: "2026-12-17",
   category: "Solar panels",

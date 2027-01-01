@@ -7,7 +7,7 @@ const pure = "https://puresealservices.co.uk/the-complete-guide-to-driveway-clea
 export const post: Post = {
   slug: "how-to-clean-a-resin-driveway",
   title: "How to clean a resin driveway without damaging it",
-  metaTitle: "How to Clean a Resin Driveway Safely | Washzilla",
+  metaTitle: "How to Clean a Resin Driveway Safely at Home | Washzilla",
   description: "How to clean a resin driveway: low pressure and a fan nozzle, resin-safe cleaners for algae and moss, what to avoid, and checking your installer's guidance.",
   excerpt: "Resin looks smart and needs a light touch. Fan nozzle, distance and a cleaner made for it.",
   date: "2026-12-17",

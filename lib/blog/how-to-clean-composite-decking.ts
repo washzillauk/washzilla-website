@@ -6,7 +6,7 @@ const tt = "https://timbertech.com/resources/care-cleaning/";
 export const post: Post = {
   slug: "how-to-clean-composite-decking",
   title: "How to clean composite decking (and keep your warranty)",
-  metaTitle: "How to Clean Composite Decking Safely | Washzilla",
+  metaTitle: "How to Clean Composite Decking Safely and Well | Washzilla",
   description: "How to clean composite decking: soft brush and warm soapy water, pressure washer limits from manufacturers, what to avoid, and checking your warranty.",
   excerpt: "Composite looks tough, but the manufacturer's small print decides what you can do to it.",
   date: "2026-12-17",
