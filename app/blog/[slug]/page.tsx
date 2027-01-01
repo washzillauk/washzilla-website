@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import BlogArticle from "@/components/BlogArticle";
 import { blogPosts } from "@/lib/blog";
+import { livePosts } from "@/lib/live";
 import { site } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -11,7 +12,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const post = blogPosts.find((p) => p.slug === slug);
-  if (!post) return {};
+  if (!post || !(await livePosts()).some((p) => p.slug === slug)) return {};
   const url = `${site.url}/blog/${post.slug}`;
   const image = post.heroIsPhoto ? `/media/${post.hero}` : "/og-image.jpg";
   return {
@@ -26,6 +27,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const post = blogPosts.find((p) => p.slug === slug);
-  if (!post) notFound();
+  if (!post || !(await livePosts()).some((p) => p.slug === slug)) notFound();
   return <BlogArticle post={post} />;
 }

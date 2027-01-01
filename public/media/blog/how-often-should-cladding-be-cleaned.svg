@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Commercial cladding cleaning">
+<rect width="1200" height="675" fill="#060b1d"/>
+<rect x="0" y="0" width="1200" height="14" fill="#e91e8c"/>
+<g fill="none" stroke="#0aa5e8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M330 120 H870 V400 H330 Z M420 120 V400 M510 120 V400 M600 120 V400 M690 120 V400 M780 120 V400"/></g>
+<rect x="60" y="480" width="206" height="44" fill="#e91e8c"/>
+<text x="78" y="512" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="28" fill="#fff" letter-spacing="2">COMMERCIAL</text>
+<text x="60" y="590" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="64" fill="#fff">CLADDING</text>
+<text x="60" y="650" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="64" fill="#fff">CLEANING</text>
+<text x="1140" y="650" text-anchor="end" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="34" fill="#0aa5e8" letter-spacing="2">WASHZILLA</text>
+</svg>

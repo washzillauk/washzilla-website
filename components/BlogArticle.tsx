@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import JsonLd from "@/components/JsonLd";
-import { posts } from "@/lib/posts";
+import { livePosts } from "@/lib/live";
 import { business } from "@/lib/schema";
 import { site } from "@/lib/site";
 import type { Block, Post } from "@/lib/blog/types";
@@ -73,7 +73,7 @@ function BlockView({ b }: { b: Block }) {
   }
 }
 
-export default function BlogArticle({ post }: { post: Post }) {
+export default async function BlogArticle({ post }: { post: Post }) {
   const url = `${site.url}/blog/${post.slug}`;
   const heroSrc = `/media/${post.hero}`;
   const schema = {
@@ -87,6 +87,7 @@ export default function BlogArticle({ post }: { post: Post }) {
     publisher: business,
     mainEntityOfPage: url,
   };
+  const posts = await livePosts();
   const related = post.related.map((s) => posts.find((p) => p.slug === s)).filter((p) => !!p);
   const nice = new Date(post.date).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 

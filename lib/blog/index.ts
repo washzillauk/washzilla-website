@@ -23,9 +23,15 @@ import { post as softWash } from "./soft-washing-vs-pressure-washing";
 import { post as plan2027 } from "./commercial-exterior-cleaning-plan-2027";
 import { post as slippery } from "./why-is-my-paving-slippery";
 import { post as gumRemoval } from "./chewing-gum-removal-for-businesses";
+import { post as chooseCleaner } from "./how-to-choose-a-roof-cleaner";
+import { post as gutterSigns } from "./signs-your-gutters-are-blocked";
+import { post as blackSpots } from "./black-spots-on-patio";
+import { post as claddingOften } from "./how-often-should-cladding-be-cleaned";
+import { post as brickStains } from "./white-stains-on-new-brickwork";
 
 // Post 1, roof-cleaning-cost, has its own page file at app/blog/roof-cleaning-cost.
 export const blogPosts: Post[] = [
+  chooseCleaner, gutterSigns, blackSpots, claddingOften, brickStains,
   lichen, softWash, plan2027, slippery, gumRemoval,
   mossRemoval, roofFrequency, gutterCost, drivewayPatioCost, blockPaving, resand, patioSlabs,
   conservatory, solar, oilStain, composite, wooden, render, commercialRoofCost, commercialGutters,

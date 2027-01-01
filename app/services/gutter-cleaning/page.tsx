@@ -336,7 +336,7 @@ export default function GutterCleaningPage() {
           </details>
         </div>
       </section>
-      <Guides slugs={["how-to-clean-fascias-and-soffits","how-to-clean-a-conservatory-roof","how-to-clean-solar-panels"]} />
+      <Guides slugs={["signs-your-gutters-are-blocked","how-to-clean-fascias-and-soffits","how-to-clean-a-conservatory-roof","how-to-clean-solar-panels"]} />
       <section className="mx-auto max-w-7xl px-4 pb-24">
         <h2 className="text-4xl">Other services</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">

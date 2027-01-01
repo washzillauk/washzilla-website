@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { businessSchema } from "@/lib/schema";
-import { posts } from "@/lib/posts";
+import { livePosts } from "@/lib/live";
 
 export const metadata: Metadata = {
   title: { absolute: "Exterior Cleaning Advice and Price Guides | Washzilla" },
@@ -13,7 +13,8 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: "Exterior Cleaning Advice and Price Guides | Washzilla", description: "Exterior cleaning advice from Washzilla in Birmingham and the West Midlands: real prices, guides for roofs, gutters and driveways, and what to avoid.", images: ["/og-image.jpg"] },
 };
 
-export default function BlogPage() {
+export default async function BlogPage() {
+  const posts = await livePosts();
   return (
     <>
     <JsonLd data={businessSchema} />
