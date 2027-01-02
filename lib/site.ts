@@ -25,6 +25,32 @@ export const moreServices = [
   { slug: "graffiti-removal", name: "Graffiti Removal" },
 ];
 
+// The header's Services menu.
+export const menuGroups = [
+  {
+    heading: "Residential",
+    items: [
+      { slug: "roof-cleaning", name: "Roof Cleaning" },
+      { slug: "gutter-cleaning", name: "Gutter Cleaning" },
+      { slug: "driveway-cleaning", name: "Driveway Cleaning" },
+      { slug: "patio-cleaning", name: "Patio Cleaning" },
+      { slug: "pressure-washing", name: "Pressure Washing" },
+      { slug: "render-cleaning", name: "Render Cleaning" },
+    ],
+  },
+  {
+    heading: "Commercial",
+    items: [
+      { slug: "commercial-exterior-cleaning", name: "Commercial Exterior" },
+      { slug: "commercial-roof-cleaning", name: "Commercial Roof" },
+      { slug: "commercial-gutter-cleaning", name: "Commercial Gutter" },
+      { slug: "cladding-cleaning", name: "Cladding Cleaning" },
+      { slug: "graffiti-removal", name: "Graffiti Removal" },
+      { slug: "render-cleaning", name: "Render Cleaning" },
+    ],
+  },
+];
+
 export const roofAreas = [
   { href: "/services/roof-cleaning", town: "Birmingham" },
   { href: "/services/roof-cleaning/bromsgrove", town: "Bromsgrove" },

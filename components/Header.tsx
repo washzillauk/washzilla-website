@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { moreServices, navLinks, roofAreas, services, site } from "@/lib/site";
+import { menuGroups, navLinks, roofAreas, site } from "@/lib/site";
 
 function ChevronDown() {
   return (
@@ -101,10 +101,7 @@ export default function Header() {
                 </Link>
                 <div className="invisible absolute left-1/2 top-full w-[36rem] -translate-x-1/2 whitespace-normal pt-4 opacity-0 transition-all group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
                   <div className="grid grid-cols-2 border-4 border-primary bg-ink shadow-block">
-                    {[
-                      { heading: "Our services", items: services },
-                      { heading: "Commercial & specialist", items: moreServices },
-                    ].map((group) => (
+                    {menuGroups.map((group) => (
                       <div key={group.heading}>
                         <p className="border-b border-border px-5 py-3 font-display uppercase text-primary">{group.heading}</p>
                         {group.items.map((s) => (
@@ -170,15 +167,20 @@ export default function Header() {
                 </Link>
               ))}
             {link.to === "/services" &&
-              [...services, ...moreServices].map((s) => (
-                <Link
-                  key={s.slug}
-                  className="block py-1 pl-4 font-display text-lg uppercase text-primary"
-                  href={`/services/${s.slug}`}
-                  onClick={close}
-                >
-                  {s.name}
-                </Link>
+              menuGroups.map((group) => (
+                <div key={group.heading}>
+                  <p className="py-1 pl-4 font-display text-lg uppercase text-accent">{group.heading}</p>
+                  {group.items.map((s) => (
+                    <Link
+                      key={s.slug}
+                      className="block py-1 pl-8 font-display text-lg uppercase text-primary"
+                      href={`/services/${s.slug}`}
+                      onClick={close}
+                    >
+                      {s.name}
+                    </Link>
+                  ))}
+                </div>
               ))}
           </div>
         ))}
