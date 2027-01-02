@@ -44,7 +44,7 @@ export default function RoofCleaningPage() {
             <p className="mb-4 inline-block bg-accent px-3 py-1 font-display text-lg uppercase text-accent-foreground">Kill the moss. Save the roof.</p>
             <h1 className="max-w-4xl text-5xl md:text-7xl lg:text-8xl">Roof cleaning in Birmingham</h1>
             <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Moss scraped off by hand, then a soft wash and biocide. A typical house is £700 to £900, with no deposit. Based in Rubery, cleaning roofs across Birmingham and the West Midlands.</p>
-            <p className="mt-4 font-display text-xl uppercase text-primary">★★★★★ 5.0 from 8 Google reviews</p>
+            <p className="mt-4 font-display text-xl uppercase text-primary">★★★★★ 5.0 from 9 Google reviews</p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link className="inline-flex items-center justify-center gap-2 px-6 py-3 font-display text-xl uppercase tracking-wide transition-transform hover:-translate-y-0.5 bg-accent text-accent-foreground shadow-block-blue" href="/contact">Get a free quote</Link>
               <a href="tel:+447745424130" className="inline-flex items-center gap-2 border-2 border-foreground px-6 py-3 font-display text-xl uppercase">
@@ -512,12 +512,12 @@ export default function RoofCleaningPage() {
               </span>
               5.0
               {" from "}
-              8
+              9
               {" Google reviews"}
             </p>
             <p className="text-sm text-muted-foreground">
               {"Review snapshot checked "}
-              16 December 2026
+              2 January 2027
             </p>
             <div className="flex flex-wrap gap-3">
               <a href={"https://www.google.com/maps/dir/?api=1&destination=52.400783,-2.021999"} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-accent px-6 py-3 font-display text-xl uppercase text-accent-foreground shadow-block-blue transition-transform hover:-translate-y-0.5">

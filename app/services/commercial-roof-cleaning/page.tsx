@@ -505,12 +505,12 @@ export default function CommercialRoofCleaningPage() {
               </span>
               5.0
               {" from "}
-              8
+              9
               {" Google reviews"}
             </p>
             <p className="text-sm text-muted-foreground">
               {"Review snapshot checked "}
-              16 December 2026
+              2 January 2027
             </p>
             <div className="flex flex-wrap gap-3">
               <a href={"https://www.google.com/maps/dir/?api=1&destination=52.400783,-2.021999"} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-accent px-6 py-3 font-display text-xl uppercase text-accent-foreground shadow-block-blue transition-transform hover:-translate-y-0.5">

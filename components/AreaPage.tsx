@@ -131,7 +131,7 @@ export default function AreaPage({ area }: { area: Area }) {
       <p className="mb-4 inline-block bg-accent px-3 py-1 font-display text-lg uppercase text-accent-foreground">{area.kicker}</p>
       <h1 className="text-5xl md:text-7xl">{area.h1}</h1>
       <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">{area.intro}</p>
-      <p className="mt-4 font-display text-xl uppercase text-primary">★★★★★ 5.0 from 8 Google reviews</p>
+      <p className="mt-4 font-display text-xl uppercase text-primary">★★★★★ 5.0 from 9 Google reviews</p>
       <div className="mt-6 flex flex-wrap gap-4">
         <a href="#quote" className="bg-accent px-6 py-3 font-display text-xl uppercase text-accent-foreground shadow-block-blue">Get a free quote</a>
         <a href={site.phoneHref} className="border-2 border-foreground px-6 py-3 font-display text-xl uppercase">Call {site.phone}</a>

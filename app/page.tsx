@@ -501,7 +501,7 @@ export default function HomePage() {
             {" / 5"}
           </span>
           <a href="https://maps.app.goo.gl/2fmtVB7oPPFvadyr8" target="_blank" rel="noreferrer" className="font-semibold underline">
-            5
+            9
             {" reviews on Google"}
           </a>
         </div>
@@ -635,7 +635,7 @@ export default function HomePage() {
             </figcaption>
           </figure>
         </div>
-        <p className="mt-6 text-center text-sm text-muted-foreground">Google reviews checked on 19 November 2026.</p>
+        <p className="mt-6 text-center text-sm text-muted-foreground">Google reviews checked on 2 January 2027.</p>
       </section>
       <section className="mx-auto grid max-w-7xl gap-12 px-4 py-24 lg:grid-cols-[1fr_1.4fr]">
         <div>
@@ -757,12 +757,12 @@ export default function HomePage() {
               </span>
               5.0
               {" from "}
-              5
+              9
               {" Google reviews"}
             </p>
             <p className="text-sm text-muted-foreground">
               {"Review snapshot checked "}
-              19 November 2026
+              2 January 2027
             </p>
             <div className="flex flex-wrap gap-3">
               <a href={"https://www.google.com/maps/dir/?api=1&destination=52.400783,-2.021999"} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-accent px-6 py-3 font-display text-xl uppercase text-accent-foreground shadow-block-blue transition-transform hover:-translate-y-0.5">
