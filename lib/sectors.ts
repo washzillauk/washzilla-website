@@ -109,7 +109,7 @@ export const sectors: Sector[] = [
     description: "Exterior cleaning for councils and public buildings in the West Midlands: paving, graffiti, gum, gutters and roofs, with RAMS and photo reports.",
     h1: "Public sector cleaning in Birmingham and the West Midlands",
     intro: "Outdoor cleaning for public buildings and spaces, documented from survey to sign-off.",
-    image: "washzilla-graffiti-on-commercial-shutters.webp",
+    image: "washzilla-window-graffiti-before.webp",
     alt: "Graffiti on commercial shutters",
     why: { h: "Paperwork matters as much as the clean", p: ["Public buyers need to show what was done, where and how it was controlled.", "We supply insurance details, risk assessments and method statements before work, and before and after photos after it."] },
     areas: [["Paved areas", "Walkways, forecourts and steps."], ["Graffiti", "Removed from brick, shutters and glass."], ["Chewing gum", "Hot-water removal."], ["Buildings", "Render, cladding and stonework soft washed."], ["Gutters", "Cleared from the ground, up to 3 storeys."], ["Roofs", "Moss removal and biocide treatment."]],

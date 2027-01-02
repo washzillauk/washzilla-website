@@ -290,7 +290,7 @@ export default function CommercialExteriorCleaningPage() {
             <figcaption className="p-4 font-display text-xl uppercase">Commercial entrance during graffiti removal</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
-            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-graffiti-on-commercial-shutters.webp" width="1200" height="1600" alt="Graffiti on commercial shutters" loading="lazy" className="aspect-[3/4] w-full object-cover" />
+            <Image sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" src="/media/washzilla-window-graffiti-before.webp" width="1200" height="1600" alt="Graffiti on commercial shutters" loading="lazy" className="aspect-[3/4] w-full object-cover" />
             <figcaption className="p-4 font-display text-xl uppercase">Graffiti on commercial shutters</figcaption>
           </figure>
           <figure className="overflow-hidden border-2 border-border bg-card">
@@ -349,7 +349,7 @@ export default function CommercialExteriorCleaningPage() {
           </details>
           <details className="group border-2 border-border bg-card p-6 open:border-primary">
             <summary className="cursor-pointer list-none font-display text-2xl uppercase">Can you clean commercial gutters and solar panels?</summary>
-            <p className="mt-4 text-muted-foreground">Yes. <Link className="underline" href="/services/gutter-cleaning">Gutter cleaning</Link> is done from the ground, up to 3 storeys.</p>
+            <p className="mt-4 text-muted-foreground">Yes. <Link className="underline" href="/services/gutter-cleaning">Gutter cleaning</Link> is done from the ground, up to 3 storeys. We also offer <Link className="underline" href="/services/commercial-gutter-cleaning">commercial gutter cleaning</Link>, <Link className="underline" href="/services/render-cleaning">render cleaning</Link> and <Link className="underline" href="/services/graffiti-removal">graffiti removal</Link>.</p>
           </details>
           <details className="group border-2 border-border bg-card p-6 open:border-primary">
             <summary className="cursor-pointer list-none font-display text-2xl uppercase">What types of business do you work with?</summary>

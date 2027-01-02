@@ -70,5 +70,5 @@ export const post: Post = {
     ["Do you clean render in Birmingham?", "Yes. Send photos for a quote."],
   ],
   related: ["how-to-clean-fascias-and-soffits", "gutter-cleaning-cost", "how-to-remove-moss-from-a-roof"],
-  service: { href: "/services/pressure-washing", label: "pressure washing" },
+  service: { href: "/services/render-cleaning", label: "render cleaning" },
 };

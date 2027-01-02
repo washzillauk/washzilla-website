@@ -14,7 +14,7 @@ export const post: Post = {
   excerpt: "Fast removal stops repeat tagging, but brick and other porous surfaces need a careful hand.",
   date: "2026-12-17",
   category: "Commercial",
-  hero: "washzilla-graffiti-on-commercial-shutters.webp",
+  hero: "washzilla-window-graffiti-before.webp",
   heroAlt: "Graffiti on a commercial unit's boarded window before removal",
   heroIsPhoto: true,
   quick: "Remove it quickly, because [Bristol City Council advises](" + bristol + ") that removal within the first 24 hours is the best way to stop it happening again. Smooth surfaces often scrub off; porous brick and historic surfaces need a careful, specialist approach.",
@@ -67,5 +67,5 @@ export const post: Post = {
     ["Do you remove graffiti in Birmingham?", "Yes. Send photos and the location."],
   ],
   related: ["car-park-cleaning", "commercial-roof-cleaning-cost", "render-cleaning-guide"],
-  service: { href: "/services/commercial-exterior-cleaning", label: "commercial exterior cleaning" },
+  service: { href: "/services/graffiti-removal", label: "graffiti removal" },
 };

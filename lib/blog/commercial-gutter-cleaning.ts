@@ -7,8 +7,8 @@ const hse = "https://www.hse.gov.uk/work-at-height/introduction.htm";
 
 export const post: Post = {
   slug: "commercial-gutter-cleaning",
-  title: "Commercial gutter cleaning: how often, and what to plan for",
-  metaTitle: "Commercial Gutter Cleaning: How Often and What to Plan",
+  title: "How often should commercial gutters be cleaned?",
+  metaTitle: "How Often Should Commercial Gutters Be Cleaned?",
   description: "Commercial gutter cleaning: how often to clean, why flat roofs and big sites clog faster, safe access, and what to put in a maintenance schedule.",
   excerpt: "No law sets the interval, but flat roofs, big catchments and trees say more than once a year.",
   date: "2026-12-17",
@@ -64,5 +64,5 @@ export const post: Post = {
     ["What should a commercial gutter clean include?", "Debris removal from gutters and downpipes, a check of outlets, before and after photos, and notes on damage."],
   ],
   related: ["commercial-roof-cleaning-cost", "car-park-cleaning", "gutter-cleaning-cost"],
-  service: { href: "/services/commercial-exterior-cleaning", label: "commercial exterior cleaning" },
+  service: { href: "/services/commercial-gutter-cleaning", label: "commercial gutter cleaning" },
 };
