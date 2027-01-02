@@ -17,6 +17,14 @@ export const services = [
   { slug: "commercial-exterior-cleaning", name: "Commercial Exterior Cleaning" },
 ];
 
+// Shown beside the main services in menus. Kept separate from `services`, which also drives the quote form and sitemap.
+export const moreServices = [
+  { slug: "commercial-roof-cleaning", name: "Commercial Roof Cleaning" },
+  { slug: "commercial-gutter-cleaning", name: "Commercial Gutter Cleaning" },
+  { slug: "render-cleaning", name: "Render Cleaning" },
+  { slug: "graffiti-removal", name: "Graffiti Removal" },
+];
+
 export const roofAreas = [
   { href: "/services/roof-cleaning", town: "Birmingham" },
   { href: "/services/roof-cleaning/bromsgrove", town: "Bromsgrove" },

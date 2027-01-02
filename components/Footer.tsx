@@ -30,6 +30,18 @@ export default function Footer() {
             <li>
               <Link className="hover:text-accent" href="/services/commercial-exterior-cleaning">Commercial Exterior Cleaning</Link>
             </li>
+            <li>
+              <Link className="hover:text-accent" href="/services/commercial-roof-cleaning">Commercial Roof Cleaning</Link>
+            </li>
+            <li>
+              <Link className="hover:text-accent" href="/services/commercial-gutter-cleaning">Commercial Gutter Cleaning</Link>
+            </li>
+            <li>
+              <Link className="hover:text-accent" href="/services/render-cleaning">Render Cleaning</Link>
+            </li>
+            <li>
+              <Link className="hover:text-accent" href="/services/graffiti-removal">Graffiti Removal</Link>
+            </li>
           </ul>
         </div>
         <div>

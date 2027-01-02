@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { navLinks, roofAreas, services, site } from "@/lib/site";
+import { moreServices, navLinks, roofAreas, services, site } from "@/lib/site";
 
 function ChevronDown() {
   return (
@@ -99,16 +99,24 @@ export default function Header() {
                   Services
                   <ChevronDown />
                 </Link>
-                <div className="invisible absolute left-1/2 top-full w-72 -translate-x-1/2 pt-4 opacity-0 transition-all group-hover:visible group-hover:opacity-100">
-                  <div className="border-4 border-primary bg-ink shadow-block">
-                    {services.map((s) => (
-                      <Link
-                        key={s.slug}
-                        className="block border-b border-border px-5 py-3 font-display uppercase last:border-0 hover:bg-accent hover:text-accent-foreground"
-                        href={`/services/${s.slug}`}
-                      >
-                        {s.name}
-                      </Link>
+                <div className="invisible absolute left-1/2 top-full w-[36rem] -translate-x-1/2 whitespace-normal pt-4 opacity-0 transition-all group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                  <div className="grid grid-cols-2 border-4 border-primary bg-ink shadow-block">
+                    {[
+                      { heading: "Our services", items: services },
+                      { heading: "Commercial & specialist", items: moreServices },
+                    ].map((group) => (
+                      <div key={group.heading}>
+                        <p className="border-b border-border px-5 py-3 font-display uppercase text-primary">{group.heading}</p>
+                        {group.items.map((s) => (
+                          <Link
+                            key={s.slug}
+                            className="block border-b border-border px-5 py-3 font-display uppercase hover:bg-accent hover:text-accent-foreground"
+                            href={`/services/${s.slug}`}
+                          >
+                            {s.name}
+                          </Link>
+                        ))}
+                      </div>
                     ))}
                   </div>
                 </div>
@@ -162,7 +170,7 @@ export default function Header() {
                 </Link>
               ))}
             {link.to === "/services" &&
-              services.map((s) => (
+              [...services, ...moreServices].map((s) => (
                 <Link
                   key={s.slug}
                   className="block py-1 pl-4 font-display text-lg uppercase text-primary"

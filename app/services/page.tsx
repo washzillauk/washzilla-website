@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import QuoteForm from "@/components/QuoteForm";
 import JsonLd from "@/components/JsonLd";
+import { moreServices } from "@/lib/site";
 import { businessSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -42,7 +43,7 @@ export default function ServicesPage() {
               {"Every surface. "}
               <span className="text-primary">Obliterated.</span>
             </h1>
-            <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Six specialist services, one standard: the cleanest finish you've ever seen. Pick a service to see exactly how we do it.</p>
+            <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">Specialist services, one standard: the cleanest finish you've ever seen. Pick a service to see exactly how we do it.</p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link className="inline-flex items-center justify-center gap-2 px-6 py-3 font-display text-xl uppercase tracking-wide transition-transform hover:-translate-y-0.5 bg-accent text-accent-foreground shadow-block-blue" href="/contact">Get a free quote</Link>
               <a href="tel:+447745424130" className="inline-flex items-center gap-2 border-2 border-foreground px-6 py-3 font-display text-xl uppercase">
@@ -299,6 +300,16 @@ export default function ServicesPage() {
               </svg>
             </Link>
           </div>
+        </div>
+      </section>
+      <section className="mx-auto max-w-7xl px-4 pt-24">
+        <h2 className="text-4xl md:text-5xl">Commercial &amp; specialist cleaning</h2>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {moreServices.map((s) => (
+            <Link key={s.slug} className="border-2 border-border bg-card p-6 font-display text-2xl uppercase hover:border-accent hover:text-accent" href={`/services/${s.slug}`}>
+              {s.name}
+            </Link>
+          ))}
         </div>
       </section>
       <section className="mx-auto grid max-w-7xl gap-12 px-4 py-24 lg:grid-cols-[1fr_1.4fr]">
